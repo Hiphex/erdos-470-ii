@@ -1,0 +1,2342 @@
+{
+  "build_log_tail": "\u2714 [3448/3630] Built Weird470.Residue (1.2s)\n\u2714 [3449/3630] Built Weird470.LeastSieve (1.3s)\n\u2714 [3450/3630] Built Weird470.Cyclic (1.6s)\n\u2714 [3451/3630] Built Weird470.UpperSieve (1.9s)\n\u2714 [3452/3630] Built Weird470.Elementary (1.6s)\n\u2714 [3453/3630] Built Weird470.DftEnergy (1.8s)\n\u2714 [3454/3630] Built Weird470.Bridge (2.1s)\n\u2714 [3455/3630] Built Weird470.PrimeReduction (1.8s)\n\u2714 [3456/3630] Built Weird470.Resonance (2.2s)\n\u2714 [3457/3630] Built Weird470.SieveTarget (1.4s)\n\u2714 [3458/3630] Built Weird470.RoughFactors (1.6s)\n\u2714 [3459/3630] Built Weird470.ProdDefs (1.6s)\n\u2714 [3460/3630] Built Weird470.RowModulation (1.9s)\n\u2714 [3461/3630] Built Weird470.Mertens (2.0s)\n\u2714 [3462/3630] Built Weird470.TypeII (1.8s)\n\u2714 [3463/3630] Built Weird470.DirichletLog (1.9s)\n\u2714 [3464/3630] Built Weird470.ProdGram (1.8s)\n\u2714 [3465/3630] Built Weird470.RoughMass (1.9s)\n\u2714 [3466/3630] Built Weird470.ProdRanks (2.0s)\n\u2714 [3467/3630] Built Weird470.HDeriv (2.4s)\n\u2714 [3468/3630] Built Weird470.FourthMoment (2.1s)\n\u2714 [3469/3630] Built Weird470.SpectralBound (2.3s)\n\u2714 [3470/3630] Built Weird470.Variance (2.2s)\n\u2714 [3471/3630] Built Weird470.ProdBox (3.6s)\n\u2714 [3472/3630] Built Weird470.OrderedFactors (1.9s)\n\u2714 [3473/3630] Built Weird470.PositiveShifts (1.8s)\n\u2714 [3474/3630] Built Weird470.GridTail (1.8s)\n\u2714 [3475/3630] Built Weird470.HSecond (2.1s)\n\u2714 [3476/3630] Built Weird470.HShift (2.1s)\n\u2714 [3477/3630] Built Weird470.TypeI (2.0s)\n\u2714 [3478/3630] Built Weird470.ProdGrid (1.9s)\n\u2714 [3479/3630] Built Weird470.HSlope (1.8s)\n\u2714 [3480/3630] Built Weird470.Hyperbola (2.2s)\n\u2714 [3481/3630] Built Weird470.Brun (6.1s)\n\u2714 [3482/3630] Built Weird470.KernelWave (2.1s)\n\u2714 [3483/3630] Built Weird470.ProdSquare (1.0s)\n\u2714 [3484/3630] Built Weird470.HDyadic (1.7s)\n\u2714 [3485/3630] Built Weird470.PaddedWindow (1.0s)\n\u2714 [3486/3630] Built Weird470.ProgressionBessel (1.9s)\n\u2714 [3487/3630] Built Weird470.BrunMean (2.2s)\n\u2714 [3488/3630] Built Weird470.HHigher (2.6s)\n\u2714 [3489/3630] Built Weird470.ProdSegments (2.2s)\n\u2714 [3490/3630] Built Weird470.SlabGrid (1.9s)\n\u2714 [3491/3630] Built Weird470.HKernel (2.4s)\n\u2714 [3492/3630] Built Weird470.WaveLink (1.0s)\n\u2714 [3493/3630] Built Weird470.BrunSpec (1.8s)\n\u2714 [3494/3630] Built Weird470.HLog (2.1s)\n\u2714 [3495/3630] Built Weird470.ProdSlow (1.7s)\n\u2714 [3496/3630] Built Weird470.BlockCost (1.5s)\n\u2714 [3497/3630] Built Weird470.ProdExponents (2.3s)\n\u2714 [3498/3630] Built Weird470.BrunBlocks (1.7s)\n\u2714 [3499/3630] Built Weird470.HTwist (1.8s)\n\u2714 [3500/3630] Built Weird470.WindowBounds (2.0s)\n\u2714 [3501/3630] Built Weird470.BrunExpansion (2.9s)\n\u2714 [3502/3630] Built Weird470.ProdWeak (3.2s)\n\u2714 [3503/3630] Built Weird470.HAbel (2.8s)\n\u2714 [3504/3630] Built Weird470.ProdPeak (2.0s)\n\u2714 [3505/3630] Built Weird470.BrunWeights (2.3s)\n\u2714 [3506/3630] Built Weird470.ProdCombine (2.2s)\n\u2714 [3507/3630] Built Weird470.SlabLoss (2.9s)\n\u2714 [3508/3630] Built Weird470.BrunEnergy (1.6s)\n\u2714 [3509/3630] Built Weird470.ProdMean (1.7s)\n\u2714 [3510/3630] Built Weird470.HDivisor (2.1s)\n\u2714 [3511/3630] Built Weird470.BrunMajor (1.6s)\n\u2714 [3512/3630] Built Weird470.ProdMesh (1.7s)\n\u2714 [3513/3630] Built Weird470.CellGeometry (3.1s)\n\u2714 [3514/3630] Built Weird470.HPeriod (1.6s)\n\u2714 [3515/3630] Built Weird470.TransferDefs (1.6s)\n\u2714 [3516/3630] Built Weird470.ProdTransforms (1.7s)\n\u2714 [3517/3630] Built Weird470.CellResidues (1.8s)\n\u2714 [3518/3630] Built Weird470.ProdMoment (2.1s)\n\u2714 [3519/3630] Built Weird470.HSignal (1.0s)\n\u2714 [3520/3630] Built Weird470.ShortTarget (1.5s)\n\u2714 [3521/3630] Built Weird470.TransferWeight (1.0s)\n\u2714 [3522/3630] Built Weird470.FejerKernel (1.9s)\n\u2714 [3523/3630] Built Weird470.ProdEndpoint (1.7s)\n\u2714 [3524/3630] Built Weird470.HSieve (2.0s)\n\u2714 [3525/3630] Built Weird470.ShortNormTarget (1.4s)\n\u2714 [3526/3630] Built Weird470.TransferMark (1.7s)\n\u2714 [3527/3630] Built Weird470.ProgressionDivisors (1.7s)\n\u2714 [3528/3630] Built Weird470.FejerAverage (1.0s)\n\u2714 [3529/3630] Built Weird470.ProdMeshGrowth (1.0s)\n\u2714 [3530/3630] Built Weird470.HRank (1.7s)\n\u2714 [3531/3630] Built Weird470.HUpper (1.7s)\n\u2714 [3532/3630] Built Weird470.TransferBounds (2.2s)\n\u2714 [3533/3630] Built Weird470.ProgressionSpacing (2.2s)\n\u2714 [3534/3630] Built Weird470.GeometricAverage (1.0s)\n\u2714 [3535/3630] Built Weird470.ProdSmooth (1.0s)\n\u2714 [3536/3630] Built Weird470.HLarge (1.9s)\n\u2714 [3537/3630] Built Weird470.ProdUpperPeak (1.8s)\n\u2714 [3538/3630] Built Weird470.HMertens (1.0s)\n\u2714 [3539/3630] Built Weird470.TransferPrime (1.7s)\n\u2714 [3540/3630] Built Weird470.ProgressionFinite (1.9s)\n\u2714 [3541/3630] Built Weird470.ProdSpectrum (1.9s)\n\u2714 [3542/3630] Built Weird470.ProdStrict (1.8s)\n\u2714 [3543/3630] Built Weird470.CellSpacing (2.3s)\n\u2714 [3544/3630] Built Weird470.HMangoldt (2.0s)\n\u2714 [3545/3630] Built Weird470.TransferGrowth (2.2s)\n\u2714 [3546/3630] Built Weird470.ProdSharp (1.6s)\n\u2714 [3547/3630] Built Weird470.ProgressionEstimate (2.2s)\n\u2714 [3548/3630] Built Weird470.HUniform (1.8s)\n\u2714 [3549/3630] Built Weird470.LatticeCells (1.9s)\n\u2714 [3550/3630] Built Weird470.ProdPartition (1.7s)\n\u2714 [3551/3630] Built Weird470.TransferCost (2.0s)\n\u2714 [3552/3630] Built Weird470.HDouble (1.7s)\n\u2714 [3553/3630] Built Weird470.BlockAlgebra (2.6s)\n\u2714 [3554/3630] Built Weird470.ProdResidue (1.6s)\n\u2714 [3555/3630] Built Weird470.HContract (1.6s)\n\u2714 [3556/3630] Built Weird470.ShortDivisors (1.0s)\n\u2714 [3557/3630] Built Weird470.ProdWindows (1.8s)\n\u2714 [3558/3630] Built Weird470.GridAlgebra (2.1s)\n\u2714 [3559/3630] Built Weird470.HConvolution (1.7s)\n\u2714 [3560/3630] Built Weird470.ShortNear (1.0s)\n\u2714 [3561/3630] Built Weird470.HLoss (1.7s)\n\u2714 [3562/3630] Built Weird470.ProdLocal (1.0s)\n\u2714 [3563/3630] Built Weird470.BlockCutoffs (2.2s)\n\u2714 [3564/3630] Built Weird470.ShortGap (1.9s)\n\u2714 [3565/3630] Built Weird470.HRoughMass (1.7s)\n\u2714 [3566/3630] Built Weird470.ProdPrimeNorm (1.9s)\n\u2714 [3567/3630] Built Weird470.ProdPhase (1.9s)\n\u2714 [3568/3630] Built Weird470.BilinearScale (1.0s)\n\u2714 [3569/3630] Built Weird470.ShortQuad (1.0s)\n\u2714 [3570/3630] Built Weird470.HRemainder (1.7s)\n\u2714 [3571/3630] Built Weird470.ProdApprox (1.6s)\n\u2714 [3572/3630] Built Weird470.ProdNeutral (1.7s)\n\u2714 [3573/3630] Built Weird470.WeightedTarget (1.6s)\n\u2714 [3574/3630] Built Weird470.ShortIntervals (1.7s)\n\u2714 [3575/3630] Built Weird470.HSelberg (1.8s)\n\u2714 [3576/3630] Built Weird470.ProdTransfer (1.8s)\n\u2714 [3577/3630] Built Weird470.ProdNorm (1.7s)\n\u2714 [3578/3630] Built Weird470.SmoothTarget (1.6s)\n\u2714 [3579/3630] Built Weird470.ShiftDensity (1.9s)\n\u2714 [3580/3630] Built Weird470.ShortVariation (1.8s)\n\u2714 [3581/3630] Built Weird470.ResidueSpacing (2.6s)\n\u2714 [3582/3630] Built Weird470.ProdSmall (1.7s)\n\u2714 [3583/3630] Built Weird470.VarianceTarget (1.6s)\n\u2714 [3584/3630] Built Weird470.SmallSplit (1.8s)\n\u2714 [3585/3630] Built Weird470.SmallHarmonic (1.8s)\n\u2714 [3586/3630] Built Weird470.ShiftCRT (1.6s)\n\u2714 [3587/3630] Built Weird470.KernelRows (1.7s)\n\u2714 [3588/3630] Built Weird470.ShortSums (2.1s)\n\u2714 [3589/3630] Built Weird470.ProdCancel (1.3s)\n\u2714 [3590/3630] Built Weird470.SmallGroup (1.7s)\n\u2714 [3591/3630] Built Weird470.WeightedKernel (1.8s)\n\u2714 [3592/3630] Built Weird470.LocalScales (2.2s)\n\u2714 [3593/3630] Built Weird470.ShortEnvelope (1.8s)\n\u2714 [3594/3630] Built Weird470.HCancel (1.6s)\n\u2714 [3595/3630] Built Weird470.WeightedFourth (4.8s)\n\u2714 [3596/3630] Built Weird470.SmallBad (1.9s)\n\u2714 [3597/3630] Built Weird470.WeightedSpectral (1.8s)\n\u2714 [3598/3630] Built Weird470.ShortBroad (1.9s)\n\u2714 [3599/3630] Built Weird470.LocalPairs (2.6s)\n\u2714 [3600/3630] Built Weird470.SmoothRange (2.2s)\n\u2714 [3601/3630] Built Weird470.WeightedDyadic (1.7s)\n\u2714 [3602/3630] Built Weird470.WeightedShifts (1.9s)\n\u2714 [3603/3630] Built Weird470.SmallFinite (1.8s)\n\u2714 [3604/3630] Built Weird470.WeightedHyperbola (1.9s)\n\u2714 [3605/3630] Built Weird470.ShortAll (1.6s)\n\u2714 [3606/3630] Built Weird470.LocalMulti (1.8s)\n\u2714 [3607/3630] Built Weird470.SmoothMass (1.9s)\n\u2714 [3608/3630] Built Weird470.SmoothWaves (2.1s)\n\u2714 [3609/3630] Built Weird470.WeightedSlab (1.6s)\n\u2714 [3610/3630] Built Weird470.SmallGrowth (2.7s)\n\u2714 [3611/3630] Built Weird470.LocalCounts (1.9s)\n\u2714 [3612/3630] Built Weird470.WeightedSlabLoss (1.7s)\n\u2714 [3613/3630] Built Weird470.ShiftAveraging (1.5s)\n\u2714 [3614/3630] Built Weird470.WeightedRows (1.7s)\n\u2714 [3615/3630] Built Weird470.ResidueRows (1.5s)\n\u2714 [3616/3630] Built Weird470.ResidueCells (1.6s)\n\u2714 [3617/3630] Built Weird470.ResidueBlock (1.6s)\n\u2714 [3618/3630] Built Weird470.WeightedBlock (1.4s)\n\u2714 [3619/3630] Built Weird470.WeightScales (2.2s)\n\u2714 [3620/3630] Built Weird470.WeightFourier (1.8s)\n\u2714 [3621/3630] Built Weird470.WeightCharges (2.2s)\n\u2714 [3622/3630] Built Weird470.WeightReady (1.6s)\n\u2714 [3623/3630] Built Weird470.WeightCosts (1.0s)\n\u2714 [3624/3630] Built Weird470.WeightedEstimate (1.3s)\n\u2714 [3625/3630] Built Weird470.SmallBilinear (1.3s)\n\u2714 [3626/3630] Built Weird470.SmoothTest (1.5s)\n\u2714 [3627/3630] Built Weird470.SmoothLink (1.4s)\n\u2714 [3628/3630] Built Weird470.Elementary470 (1.3s)\n\u2714 [3629/3630] Built Solution (1.2s)\nBuild completed successfully (3630 jobs).",
+  "bwrap_source_tag": "v0.12.0",
+  "challenge": {
+    "bytes": 346,
+    "canonical_olean_sha256": "7d866d3b9047ea26548f5bcef23599029635440d90fcf7ba8b897d22282f8d06",
+    "dependencies": [
+      {
+        "provenance": "allowlisted",
+        "repository": "leanprover-community/mathlib4"
+      }
+    ],
+    "direct_imports": [
+      "Mathlib.Data.Set.Finite.Lattice",
+      "Mathlib.NumberTheory.FactorisationProperties"
+    ],
+    "lines": 11,
+    "module": "Challenge",
+    "path": "Challenge.lean",
+    "sha256": "d93f3ace959df32ac47bd09b6b6dc7375e873fdfa206d9f701a18a7816d9e1fc",
+    "transitive_source_count": 3,
+    "trust_level": "high",
+    "untrusted_sources": []
+  },
+  "checked_at": "2026-12-26T17:12:06Z",
+  "classification": {
+    "arxiv": [
+      {
+        "code": "math.NT",
+        "name": "Number Theory"
+      }
+    ],
+    "msc2020": [
+      {
+        "code": "11A25",
+        "name": "Arithmetic functions; related numbers; inversion formulas"
+      },
+      {
+        "code": "11N05",
+        "name": "Distribution of primes"
+      },
+      {
+        "code": "11N36",
+        "name": "Applications of sieve methods"
+      }
+    ]
+  },
+  "comparator": {
+    "challenge_module": "Challenge",
+    "definition_names": [],
+    "path": "comparator.json",
+    "permitted_axioms": [
+      "propext",
+      "Quot.sound",
+      "Classical.choice"
+    ],
+    "sha256": "dc22d374a8c3ba78467c66027a8018a25149aadb90c6ce1efbfabdc27e305239",
+    "solution_module": "Solution",
+    "theorem_names": [
+      "StatementCheck.exact_target"
+    ]
+  },
+  "comparator_log_tail": "Running Lean default kernel on solution\nLean default kernel accepts the solution\nYour solution is okay!",
+  "con_ron_checker": {
+    "archive_sha256": "21f6c1950765a2fcfd34d9925904fe0032f85ca0601df147037b38b3fe0a1ce6",
+    "archive_url": "https://github.com/leanprover/lean4/releases/download/v4.37.0-rc2/lean-4.37.0-rc2-linux.tar.zst",
+    "binary_sha256": "ef7244959fe53aa85dfab5ce08ae0d53c3830f24258871620c8c10957287d5de",
+    "kind": "maintainer-pinned-release",
+    "release_commit": "97c12b4b3a30da846df0acb6ea9bedffa21428ea",
+    "release_tag": "v4.37.0-rc2",
+    "source_toolchain": "leanprover/lean4:v4.35.0"
+  },
+  "errors": [],
+  "existing_id": null,
+  "formalization": {
+    "automation_method_count": 1,
+    "path": "formalization.yaml",
+    "project_name": "Infinitely many primitive weird numbers",
+    "review_status": "self-assessed",
+    "sha256": "fc58f594abb19857a1c3f63b70fc9b4a996ec607cb404ab447da31c5ac555238",
+    "source_count": 5
+  },
+  "kernel_attempts": [
+    {
+      "argv": [
+        "/home/runner/work/_temp/palomar/trusted-checker-update/con-ron",
+        "--jobs=2",
+        "--verified"
+      ],
+      "attempt": 1,
+      "budget_seconds": 3600,
+      "detail": "con-ron: accepted 47296 declarations (--verified)",
+      "exit_code": 0,
+      "name": "con-ron",
+      "reason": "complete",
+      "status": "accepted"
+    },
+    {
+      "argv": [
+        "/home/runner/.elan/toolchains/leanprover--lean4---v4.35.0/bin/nanoda_bin"
+      ],
+      "budget_seconds": 1800,
+      "detail": "",
+      "exit_code": 0,
+      "name": "nanoda",
+      "reason": "complete",
+      "status": "accepted"
+    }
+  ],
+  "kernels": [
+    {
+      "argv": [
+        "/home/runner/work/_temp/palomar/trusted-checker-update/con-ron",
+        "--jobs=2",
+        "--verified"
+      ],
+      "name": "con-ron"
+    },
+    {
+      "argv": [
+        "/home/runner/.elan/toolchains/leanprover--lean4---v4.35.0/bin/nanoda_bin"
+      ],
+      "name": "nanoda"
+    }
+  ],
+  "lake_manifest": {
+    "path": "lake-manifest.json",
+    "sha256": "450a5ce5a8bb4101851dd4ee2d91ba8c18653f4082c658797cfc65f7327f7283"
+  },
+  "lakefile": {
+    "format": "toml",
+    "path": "lakefile.toml",
+    "sha256": "3a5542abcfb1adcec760f4d5e36613ec797c56876cacdae935bbbc04eefa413e"
+  },
+  "lean_toolchain": "leanprover/lean4:v4.35.0",
+  "lean_toolchain_path": "lean-toolchain",
+  "license": {
+    "declared_identifier": "Apache-2.0",
+    "detected_identifier": "Apache-2.0",
+    "path": "LICENSE",
+    "sha256": "b40930bbcf80744c86c46a12bc9da056641d722716c378f5659b9e555ef833e1"
+  },
+  "mathlib_cache": {
+    "available": true,
+    "required": true
+  },
+  "mathlib_toolchain": [
+    {
+      "revision": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+      "toolchain": "leanprover/lean4:v4.35.0"
+    }
+  ],
+  "orcid_validation": {
+    "checked_at": "2026-12-26T17:07:28Z",
+    "records": [],
+    "registry": "https://orcid.org",
+    "schema_version": 1
+  },
+  "phase": "verification",
+  "project_dependencies": [
+    {
+      "name": "mathlib",
+      "repository": "leanprover-community/mathlib4",
+      "revision": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+      "url": "https://github.com/leanprover-community/mathlib4"
+    },
+    {
+      "name": "plausible",
+      "repository": "leanprover-community/plausible",
+      "revision": "dfa4f38190d07c37e315953e08b90fe2d95b3c24",
+      "url": "https://github.com/leanprover-community/plausible"
+    },
+    {
+      "name": "LeanSearchClient",
+      "repository": "leanprover-community/LeanSearchClient",
+      "revision": "d6b4c7be5be75ec4917c873ac50c756dc1436372",
+      "url": "https://github.com/leanprover-community/LeanSearchClient"
+    },
+    {
+      "name": "importGraph",
+      "repository": "leanprover-community/import-graph",
+      "revision": "a41f0e9a4dea23188ea9cc1c41ac9f8bbafe0b93",
+      "url": "https://github.com/leanprover-community/import-graph"
+    },
+    {
+      "name": "proofwidgets",
+      "repository": "leanprover-community/ProofWidgets4",
+      "revision": "df72b022e558978a1c50264cfc4d7fec86fa8e04",
+      "url": "https://github.com/leanprover-community/ProofWidgets4"
+    },
+    {
+      "name": "aesop",
+      "repository": "leanprover-community/aesop",
+      "revision": "4a174c490d8707121c4a9290800489f105d85e07",
+      "url": "https://github.com/leanprover-community/aesop"
+    },
+    {
+      "name": "Qq",
+      "repository": "leanprover-community/quote4",
+      "revision": "dce0ad79c486cb1fb504af04f953c3466b0c6db8",
+      "url": "https://github.com/leanprover-community/quote4"
+    },
+    {
+      "name": "batteries",
+      "repository": "leanprover-community/batteries",
+      "revision": "66e469188fe07963e5cf666c7d4433f45b8131c5",
+      "url": "https://github.com/leanprover-community/batteries"
+    },
+    {
+      "name": "Cli",
+      "repository": "leanprover/lean4-cli",
+      "revision": "c24fe6078c630e89b489bffe59b3e20ac30d12c8",
+      "url": "https://github.com/leanprover/lean4-cli"
+    }
+  ],
+  "protected_config": "{\n  \"challenge_module\": \"PalomarCanonical984e678888bb1b1316a968b2.Challenge\",\n  \"definition_names\": [],\n  \"external_kernels\": {},\n  \"permitted_axioms\": [\n    \"propext\",\n    \"Quot.sound\",\n    \"Classical.choice\"\n  ],\n  \"solution_module\": \"Solution\",\n  \"theorem_names\": [\n    \"StatementCheck.exact_target\"\n  ]\n}\n",
+  "protected_config_sha256": "c1f35eca9e47f00f70564d6a22221a436e3d6b1c65114f3b5af0245f6cd10c42",
+  "provenance": {
+    "mathematical_sources": [
+      {
+        "authors": [],
+        "identifier": "https://github.com/Hiphex/erdos-470-ii/blob/d38da1eac959ef7865a84dcc9d487f1026452b6c/elementary.pdf",
+        "location": "Theorem on the first page, infinitude consequence",
+        "note": "The project published this parallel research draft and a Lean proof together. The submitted development ports that Lean proof. The draft and Lean proof establish the same infinitude conclusion through different choices in the analytic argument.",
+        "relationship": "formalizes",
+        "title": "Primitive weird numbers from elementary estimates on primes",
+        "type": "paper"
+      },
+      {
+        "authors": [],
+        "identifier": "https://www.erdosproblems.com/470",
+        "location": "The second question, on the infinitude of primitive weird numbers",
+        "note": "The problem listing supplies the target question.",
+        "relationship": "background",
+        "title": "Erd\u0151s problem 470"
+      },
+      {
+        "authors": [
+          {
+            "name": "S. J. Benkoski"
+          },
+          {
+            "name": "Paul Erd\u0151s"
+          }
+        ],
+        "identifier": "https://doi.org/10.1090/S0025-5718-1974-0347726-9",
+        "location": "Mathematics of Computation 28 (1974), 617\u2013623",
+        "note": "Historical source on weird and pseudoperfect numbers.",
+        "relationship": "background",
+        "title": "On weird and pseudoperfect numbers",
+        "type": "paper"
+      },
+      {
+        "authors": [
+          {
+            "name": "Giuseppe Melfi"
+          }
+        ],
+        "identifier": "https://doi.org/10.1016/j.jnt.2014.07.024",
+        "location": "Journal of Number Theory 147 (2015), 508\u2013514",
+        "note": "Melfi studies the same 2^k p q family and derives infinitude under a hypothesis on gaps between consecutive primes. The submitted proof uses its own residue criterion and proves the prime estimate it needs.",
+        "relationship": "background",
+        "title": "On the conditional infiniteness of primitive weird numbers",
+        "type": "paper"
+      },
+      {
+        "authors": [
+          {
+            "name": "Gianluca Amato"
+          },
+          {
+            "name": "Maximilian F. Hasler"
+          },
+          {
+            "name": "Giuseppe Melfi"
+          },
+          {
+            "name": "Maurizio Parton"
+          }
+        ],
+        "identifier": "https://hexagonmath.org/pdf/2612.06524v1",
+        "location": "Version 1, Theorem 1",
+        "note": "Under the Riemann hypothesis this work proves infinitude and constructs a primitive weird number for each prescribed number of distinct prime factors at least three. The compared theorem here states unconditional infinitude.",
+        "relationship": "background",
+        "title": "Primitive weird numbers with a prescribed number of distinct prime factors",
+        "type": "paper"
+      }
+    ],
+    "related_formalizations": [
+      {
+        "identifier": "https://github.com/Hiphex/erdos-470-ii/tree/d38da1eac959ef7865a84dcc9d487f1026452b6c",
+        "note": "Original Lean 4.33.1 development, including the same StatementCheck.exact_target. This submission ports the proof to Lean 4.35.0 and adds a separate Challenge and Solution for Comparator.",
+        "relationship": "adapts"
+      },
+      {
+        "identifier": "https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/ErdosProblems/470.lean#L28-L52",
+        "note": "The target is the statement of Erdos470.erdos_470.parts.ii with Erdos470.PrimitiveWeird unfolded. The proof develops independently of the catalogue using Mathlib and local proof modules.",
+        "relationship": "other"
+      },
+      {
+        "identifier": "https://github.com/parton69/primitive-weird-numbers-rh/tree/1cc46e6e60b5aea775291dc987021dd24e2db947",
+        "note": "PALOMAR-2026-12-24-000296 formalizes the conditional result of Amato, Hasler, Melfi and Parton, including the prescribed-factor conclusion.",
+        "relationship": "independent"
+      }
+    ],
+    "repository_role": "substantive-development",
+    "responsible_maintainers": [
+      {
+        "name": "Hiphex"
+      }
+    ],
+    "result_origin": "source-based"
+  },
+  "resource_summary": [
+    {
+      "commands": 7,
+      "deadline_fired": false,
+      "elapsed_seconds": 0.172,
+      "memory_peak_bytes": 14213120,
+      "nonzero_returncodes": 4,
+      "oom_kills": 0,
+      "peak_tasks_observed": 1,
+      "phase": "confinement-initial",
+      "readings": 14,
+      "readings_kept": 14,
+      "supervisor_timeout": false,
+      "system_cpu_seconds": 0.139,
+      "user_cpu_seconds": 0.194,
+      "workspace_disk_peak_bytes": 0
+    },
+    {
+      "commands": 3,
+      "deadline_fired": false,
+      "elapsed_seconds": 0.129,
+      "memory_peak_bytes": 27049984,
+      "nonzero_returncodes": 0,
+      "oom_kills": 0,
+      "peak_tasks_observed": 1,
+      "phase": "source-requirements",
+      "readings": 6,
+      "readings_kept": 6,
+      "supervisor_timeout": false,
+      "system_cpu_seconds": 0.092,
+      "user_cpu_seconds": 0.105,
+      "workspace_disk_peak_bytes": 0
+    },
+    {
+      "commands": 18,
+      "deadline_fired": false,
+      "elapsed_seconds": 3.063,
+      "memory_peak_bytes": 360767488,
+      "nonzero_returncodes": 6,
+      "oom_kills": 0,
+      "peak_tasks_observed": 1,
+      "phase": "comparator-preflight",
+      "readings": 36,
+      "readings_kept": 36,
+      "supervisor_timeout": false,
+      "system_cpu_seconds": 1.48,
+      "user_cpu_seconds": 2.084,
+      "workspace_disk_peak_bytes": 0
+    },
+    {
+      "commands": 2,
+      "deadline_fired": false,
+      "elapsed_seconds": 1.343,
+      "memory_peak_bytes": 152997888,
+      "nonzero_returncodes": 0,
+      "oom_kills": 0,
+      "peak_tasks_observed": 3,
+      "phase": "module-resolution",
+      "readings": 4,
+      "readings_kept": 4,
+      "supervisor_timeout": false,
+      "system_cpu_seconds": 0.421,
+      "user_cpu_seconds": 1.01,
+      "workspace_disk_peak_bytes": 745472
+    },
+    {
+      "commands": 3,
+      "deadline_fired": false,
+      "elapsed_seconds": 27.61,
+      "memory_peak_bytes": 8970739712,
+      "nonzero_returncodes": 0,
+      "oom_kills": 0,
+      "peak_tasks_observed": 3,
+      "phase": "trusted-cache",
+      "readings": 6,
+      "readings_kept": 6,
+      "supervisor_timeout": false,
+      "system_cpu_seconds": 64.171,
+      "user_cpu_seconds": 48.943,
+      "workspace_disk_peak_bytes": 8009170944
+    },
+    {
+      "commands": 3,
+      "deadline_fired": false,
+      "elapsed_seconds": 0.627,
+      "memory_peak_bytes": 189722624,
+      "nonzero_returncodes": 0,
+      "oom_kills": 0,
+      "peak_tasks_observed": 1,
+      "phase": "canonical-challenge",
+      "readings": 6,
+      "readings_kept": 6,
+      "supervisor_timeout": false,
+      "system_cpu_seconds": 0.262,
+      "user_cpu_seconds": 0.428,
+      "workspace_disk_peak_bytes": 0
+    },
+    {
+      "commands": 8,
+      "deadline_fired": false,
+      "elapsed_seconds": 0.179,
+      "memory_peak_bytes": 13991936,
+      "nonzero_returncodes": 4,
+      "oom_kills": 0,
+      "peak_tasks_observed": 1,
+      "phase": "confinement-final",
+      "readings": 16,
+      "readings_kept": 16,
+      "supervisor_timeout": false,
+      "system_cpu_seconds": 0.175,
+      "user_cpu_seconds": 0.177,
+      "workspace_disk_peak_bytes": 0
+    },
+    {
+      "commands": 2,
+      "deadline_fired": false,
+      "elapsed_seconds": 1.902,
+      "memory_peak_bytes": 114896896,
+      "nonzero_returncodes": 0,
+      "oom_kills": 0,
+      "peak_tasks_observed": 1,
+      "phase": "candidate-configuration",
+      "readings": 4,
+      "readings_kept": 4,
+      "supervisor_timeout": false,
+      "system_cpu_seconds": 0.999,
+      "user_cpu_seconds": 1.008,
+      "workspace_disk_peak_bytes": 0
+    },
+    {
+      "commands": 1,
+      "deadline_fired": false,
+      "elapsed_seconds": 1.198,
+      "memory_peak_bytes": 464637952,
+      "nonzero_returncodes": 0,
+      "oom_kills": 0,
+      "peak_tasks_observed": 3,
+      "phase": "challenge-export",
+      "readings": 2,
+      "readings_kept": 2,
+      "supervisor_timeout": false,
+      "system_cpu_seconds": 0.517,
+      "user_cpu_seconds": 0.702,
+      "workspace_disk_peak_bytes": 8749056
+    },
+    {
+      "commands": 1,
+      "deadline_fired": false,
+      "elapsed_seconds": 85.459,
+      "memory_peak_bytes": 3026063360,
+      "nonzero_returncodes": 0,
+      "oom_kills": 0,
+      "peak_tasks_observed": 3,
+      "phase": "solution-build",
+      "readings": 2,
+      "readings_kept": 2,
+      "supervisor_timeout": false,
+      "system_cpu_seconds": 85.748,
+      "user_cpu_seconds": 369.212,
+      "workspace_disk_peak_bytes": 454062080
+    },
+    {
+      "commands": 1,
+      "deadline_fired": false,
+      "elapsed_seconds": 11.956,
+      "memory_peak_bytes": 1137905664,
+      "nonzero_returncodes": 0,
+      "oom_kills": 0,
+      "peak_tasks_observed": 3,
+      "phase": "solution-export",
+      "readings": 2,
+      "readings_kept": 2,
+      "supervisor_timeout": false,
+      "system_cpu_seconds": 1.148,
+      "user_cpu_seconds": 10.824,
+      "workspace_disk_peak_bytes": 339812352
+    },
+    {
+      "commands": 1,
+      "deadline_fired": false,
+      "elapsed_seconds": 45.094,
+      "memory_peak_bytes": 1029799936,
+      "nonzero_returncodes": 0,
+      "oom_kills": 0,
+      "peak_tasks_observed": 3,
+      "phase": "comparator",
+      "readings": 2,
+      "readings_kept": 2,
+      "supervisor_timeout": false,
+      "system_cpu_seconds": 0.316,
+      "user_cpu_seconds": 44.79,
+      "workspace_disk_peak_bytes": 12288
+    },
+    {
+      "commands": 1,
+      "deadline_fired": false,
+      "elapsed_seconds": 6.77,
+      "memory_peak_bytes": 431099904,
+      "nonzero_returncodes": 0,
+      "oom_kills": 0,
+      "peak_tasks_observed": 3,
+      "phase": "second-kernel",
+      "readings": 2,
+      "readings_kept": 2,
+      "supervisor_timeout": false,
+      "system_cpu_seconds": 0.084,
+      "user_cpu_seconds": 11.803,
+      "workspace_disk_peak_bytes": 0
+    },
+    {
+      "commands": 1,
+      "deadline_fired": false,
+      "elapsed_seconds": 7.069,
+      "memory_peak_bytes": 411037696,
+      "nonzero_returncodes": 0,
+      "oom_kills": 0,
+      "peak_tasks_observed": 3,
+      "phase": "nanoda",
+      "readings": 2,
+      "readings_kept": 2,
+      "supervisor_timeout": false,
+      "system_cpu_seconds": 0.272,
+      "user_cpu_seconds": 19.734,
+      "workspace_disk_peak_bytes": 0
+    }
+  ],
+  "resource_usage": [
+    {
+      "elapsed_seconds": 0.015,
+      "max_rss_kib": 13280,
+      "memory_source": "cgroup",
+      "peak_tasks_observed": 1,
+      "phase": "confinement-initial",
+      "returncode": 0,
+      "system_cpu_seconds": 0.017,
+      "user_cpu_seconds": 0.021,
+      "workspace_disk_peak_bytes": 0
+    },
+    {
+      "cpu_max_applied": false,
+      "cpu_usage_nanoseconds": 40670000,
+      "deadline_fired": false,
+      "exec_main_code": "1",
+      "exec_main_status": "0",
+      "memory_events": {
+        "oom": 0,
+        "oom_kill": 0
+      },
+      "memory_peak_bytes": 9310208,
+      "phase": "confinement-initial:cgroup",
+      "pids_events_max": 0,
+      "rlimits_applied": {
+        "FSIZE": 1099511627776,
+        "NOFILE": 131072
+      },
+      "supervisor": "cgroup",
+      "supervisor_timeout": false,
+      "systemd_active_state": "inactive",
+      "systemd_result": "success"
+    },
+    {
+      "elapsed_seconds": 0.028,
+      "max_rss_kib": 13352,
+      "memory_source": "cgroup",
+      "peak_tasks_observed": 1,
+      "phase": "confinement-initial",
+      "returncode": 0,
+      "system_cpu_seconds": 0.012,
+      "user_cpu_seconds": 0.037,
+      "workspace_disk_peak_bytes": 0
+    },
+    {
+      "cpu_max_applied": false,
+      "cpu_usage_nanoseconds": 53059000,
+      "deadline_fired": false,
+      "exec_main_code": "1",
+      "exec_main_status": "0",
+      "memory_events": {
+        "oom": 0,
+        "oom_kill": 0
+      },
+      "memory_peak_bytes": 13344768,
+      "phase": "confinement-initial:cgroup",
+      "pids_events_max": 0,
+      "rlimits_applied": {
+        "FSIZE": 1099511627776,
+        "NOFILE": 131072
+      },
+      "supervisor": "cgroup",
+      "supervisor_timeout": false,
+      "systemd_active_state": "inactive",
+      "systemd_result": "success"
+    },
+    {
+      "elapsed_seconds": 0.015,
+      "max_rss_kib": 13312,
+      "memory_source": "cgroup",
+      "peak_tasks_observed": 1,
+      "phase": "confinement-initial",
+      "returncode": 1,
+      "system_cpu_seconds": 0.021,
+      "user_cpu_seconds": 0.017,
+      "workspace_disk_peak_bytes": 0
+    },
+    {
+      "cpu_max_applied": false,
+      "cpu_usage_nanoseconds": 41067000,
+      "deadline_fired": false,
+      "exec_main_code": "1",
+      "exec_main_status": "1",
+      "memory_events": {
+        "oom": 0,
+        "oom_kill": 0
+      },
+      "memory_peak_bytes": 9306112,
+      "phase": "confinement-initial:cgroup",
+      "pids_events_max": 0,
+      "rlimits_applied": {
+        "FSIZE": 1099511627776,
+        "NOFILE": 131072
+      },
+      "supervisor": "cgroup",
+      "supervisor_timeout": false,
+      "systemd_active_state": "failed",
+      "systemd_result": "exit-code"
+    },
+    {
+      "elapsed_seconds": 0.028,
+      "max_rss_kib": 13416,
+      "memory_source": "cgroup",
+      "peak_tasks_observed": 1,
+      "phase": "confinement-initial",
+      "returncode": 0,
+      "system_cpu_seconds": 0.026,
+      "user_cpu_seconds": 0.026,
+      "workspace_disk_peak_bytes": 0
+    },
+    {
+      "cpu_max_applied": false,
+      "cpu_usage_nanoseconds": 55019000,
+      "deadline_fired": false,
+      "exec_main_code": "1",
+      "exec_main_status": "0",
+      "memory_events": {
+        "oom": 0,
+        "oom_kill": 0
+      },
+      "memory_peak_bytes": 13971456,
+      "phase": "confinement-initial:cgroup",
+      "pids_events_max": 0,
+      "rlimits_applied": {
+        "FSIZE": 1099511627776,
+        "NOFILE": 131072
+      },
+      "supervisor": "cgroup",
+      "supervisor_timeout": false,
+      "systemd_active_state": "inactive",
+      "systemd_result": "success"
+    },
+    {
+      "elapsed_seconds": 0.029,
+      "max_rss_kib": 13348,
+      "memory_source": "cgroup",
+      "peak_tasks_observed": 1,
+      "phase": "confinement-initial",
+      "returncode": 1,
+      "system_cpu_seconds": 0.03,
+      "user_cpu_seconds": 0.021,
+      "workspace_disk_peak_bytes": 0
+    },
+    {
+      "cpu_max_applied": false,
+      "cpu_usage_nanoseconds": 54256000,
+      "deadline_fired": false,
+      "exec_main_code": "1",
+      "exec_main_status": "1",
+      "memory_events": {
+        "oom": 0,
+        "oom_kill": 0
+      },
+      "memory_peak_bytes": 13926400,
+      "phase": "confinement-initial:cgroup",
+      "pids_events_max": 0,
+      "rlimits_applied": {
+        "FSIZE": 1099511627776,
+        "NOFILE": 131072
+      },
+      "supervisor": "cgroup",
+      "supervisor_timeout": false,
+      "systemd_active_state": "failed",
+      "systemd_result": "exit-code"
+    },
+    {
+      "elapsed_seconds": 0.03,
+      "max_rss_kib": 13628,
+      "memory_source": "cgroup",
+      "peak_tasks_observed": 1,
+      "phase": "confinement-initial",
+      "returncode": 1,
+      "system_cpu_seconds": 0.02,
+      "user_cpu_seconds": 0.033,
+      "workspace_disk_peak_bytes": 0
+    },
+    {
+      "cpu_max_applied": false,
+      "cpu_usage_nanoseconds": 57580000,
+      "deadline_fired": false,
+      "exec_main_code": "1",
+      "exec_main_status": "1",
+      "memory_events": {
+        "oom": 0,
+        "oom_kill": 0
+      },
+      "memory_peak_bytes": 14213120,
+      "phase": "confinement-initial:cgroup",
+      "pids_events_max": 0,
+      "rlimits_applied": {
+        "FSIZE": 1099511627776,
+        "NOFILE": 131072
+      },
+      "supervisor": "cgroup",
+      "supervisor_timeout": false,
+      "systemd_active_state": "failed",
+      "systemd_result": "exit-code"
+    },
+    {
+      "elapsed_seconds": 0.027,
+      "max_rss_kib": 13376,
+      "memory_source": "cgroup",
+      "peak_tasks_observed": 1,
+      "phase": "confinement-initial",
+      "returncode": 1,
+      "system_cpu_seconds": 0.013,
+      "user_cpu_seconds": 0.039,
+      "workspace_disk_peak_bytes": 0
+    },
+    {
+      "cpu_max_applied": false,
+      "cpu_usage_nanoseconds": 54919000,
+      "deadline_fired": false,
+      "exec_main_code": "1",
+      "exec_main_status": "1",
+      "memory_events": {
+        "oom": 0,
+        "oom_kill": 0
+      },
+      "memory_peak_bytes": 12886016,
+      "phase": "confinement-initial:cgroup",
+      "pids_events_max": 0,
+      "rlimits_applied": {
+        "FSIZE": 1099511627776,
+        "NOFILE": 131072
+      },
+      "supervisor": "cgroup",
+      "supervisor_timeout": false,
+      "systemd_active_state": "failed",
+      "systemd_result": "exit-code"
+    },
+    {
+      "elapsed_seconds": 0.043,
+      "max_rss_kib": 25924,
+      "memory_source": "cgroup",
+      "peak_tasks_observed": 1,
+      "phase": "source-requirements",
+      "returncode": 0,
+      "system_cpu_seconds": 0.024,
+      "user_cpu_seconds": 0.041,
+      "workspace_disk_peak_bytes": 0
+    },
+    {
+      "cpu_max_applied": false,
+      "cpu_usage_nanoseconds": 69138000,
+      "deadline_fired": false,
+      "exec_main_code": "1",
+      "exec_main_status": "0",
+      "memory_events": {
+        "oom": 0,
+        "oom_kill": 0
+      },
+      "memory_peak_bytes": 26804224,
+      "phase": "source-requirements:cgroup",
+      "pids_events_max": 0,
+      "rlimits_applied": {
+        "FSIZE": 1099511627776,
+        "NOFILE": 131072
+      },
+      "supervisor": "cgroup",
+      "supervisor_timeout": false,
+      "systemd_active_state": "inactive",
+      "systemd_result": "success"
+    },
+    {
+      "elapsed_seconds": 0.043,
+      "max_rss_kib": 26144,
+      "memory_source": "cgroup",
+      "peak_tasks_observed": 1,
+      "phase": "source-requirements",
+      "returncode": 0,
+      "system_cpu_seconds": 0.035,
+      "user_cpu_seconds": 0.031,
+      "workspace_disk_peak_bytes": 0
+    },
+    {
+      "cpu_max_applied": false,
+      "cpu_usage_nanoseconds": 69711000,
+      "deadline_fired": false,
+      "exec_main_code": "1",
+      "exec_main_status": "0",
+      "memory_events": {
+        "oom": 0,
+        "oom_kill": 0
+      },
+      "memory_peak_bytes": 27029504,
+      "phase": "source-requirements:cgroup",
+      "pids_events_max": 0,
+      "rlimits_applied": {
+        "FSIZE": 1099511627776,
+        "NOFILE": 131072
+      },
+      "supervisor": "cgroup",
+      "supervisor_timeout": false,
+      "systemd_active_state": "inactive",
+      "systemd_result": "success"
+    },
+    {
+      "elapsed_seconds": 0.043,
+      "max_rss_kib": 26164,
+      "memory_source": "cgroup",
+      "peak_tasks_observed": 1,
+      "phase": "source-requirements",
+      "returncode": 0,
+      "system_cpu_seconds": 0.033,
+      "user_cpu_seconds": 0.033,
+      "workspace_disk_peak_bytes": 0
+    },
+    {
+      "cpu_max_applied": false,
+      "cpu_usage_nanoseconds": 69984000,
+      "deadline_fired": false,
+      "exec_main_code": "1",
+      "exec_main_status": "0",
+      "memory_events": {
+        "oom": 0,
+        "oom_kill": 0
+      },
+      "memory_peak_bytes": 27049984,
+      "phase": "source-requirements:cgroup",
+      "pids_events_max": 0,
+      "rlimits_applied": {
+        "FSIZE": 1099511627776,
+        "NOFILE": 131072
+      },
+      "supervisor": "cgroup",
+      "supervisor_timeout": false,
+      "systemd_active_state": "inactive",
+      "systemd_result": "success"
+    },
+    {
+      "elapsed_seconds": 0.157,
+      "max_rss_kib": 79312,
+      "memory_source": "cgroup",
+      "peak_tasks_observed": 1,
+      "phase": "comparator-preflight",
+      "returncode": 0,
+      "system_cpu_seconds": 0.07,
+      "user_cpu_seconds": 0.111,
+      "workspace_disk_peak_bytes": 0
+    },
+    {
+      "cpu_max_applied": false,
+      "cpu_usage_nanoseconds": 185113000,
+      "deadline_fired": false,
+      "exec_main_code": "1",
+      "exec_main_status": "0",
+      "memory_events": {
+        "oom": 0,
+        "oom_kill": 0
+      },
+      "memory_peak_bytes": 81473536,
+      "phase": "comparator-preflight:cgroup",
+      "pids_events_max": 0,
+      "rlimits_applied": {
+        "FSIZE": 1099511627776,
+        "NOFILE": 131072
+      },
+      "supervisor": "cgroup",
+      "supervisor_timeout": false,
+      "systemd_active_state": "inactive",
+      "systemd_result": "success"
+    },
+    {
+      "elapsed_seconds": 0.382,
+      "max_rss_kib": 350788,
+      "memory_source": "cgroup",
+      "peak_tasks_observed": 1,
+      "phase": "comparator-preflight",
+      "returncode": 0,
+      "system_cpu_seconds": 0.197,
+      "user_cpu_seconds": 0.205,
+      "workspace_disk_peak_bytes": 0
+    },
+    {
+      "cpu_max_applied": false,
+      "cpu_usage_nanoseconds": 406438000,
+      "deadline_fired": false,
+      "exec_main_code": "1",
+      "exec_main_status": "0",
+      "memory_events": {
+        "oom": 0,
+        "oom_kill": 0
+      },
+      "memory_peak_bytes": 359464960,
+      "phase": "comparator-preflight:cgroup",
+      "pids_events_max": 0,
+      "rlimits_applied": {
+        "FSIZE": 1099511627776,
+        "NOFILE": 131072
+      },
+      "supervisor": "cgroup",
+      "supervisor_timeout": false,
+      "systemd_active_state": "inactive",
+      "systemd_result": "success"
+    },
+    {
+      "elapsed_seconds": 0.156,
+      "max_rss_kib": 79804,
+      "memory_source": "cgroup",
+      "peak_tasks_observed": 1,
+      "phase": "comparator-preflight",
+      "returncode": 0,
+      "system_cpu_seconds": 0.08,
+      "user_cpu_seconds": 0.097,
+      "workspace_disk_peak_bytes": 0
+    },
+    {
+      "cpu_max_applied": false,
+      "cpu_usage_nanoseconds": 180924000,
+      "deadline_fired": false,
+      "exec_main_code": "1",
+      "exec_main_status": "0",
+      "memory_events": {
+        "oom": 0,
+        "oom_kill": 0
+      },
+      "memory_peak_bytes": 81760256,
+      "phase": "comparator-preflight:cgroup",
+      "pids_events_max": 0,
+      "rlimits_applied": {
+        "FSIZE": 1099511627776,
+        "NOFILE": 131072
+      },
+      "supervisor": "cgroup",
+      "supervisor_timeout": false,
+      "systemd_active_state": "inactive",
+      "systemd_result": "success"
+    },
+    {
+      "elapsed_seconds": 0.402,
+      "max_rss_kib": 350856,
+      "memory_source": "cgroup",
+      "peak_tasks_observed": 1,
+      "phase": "comparator-preflight",
+      "returncode": 0,
+      "system_cpu_seconds": 0.204,
+      "user_cpu_seconds": 0.217,
+      "workspace_disk_peak_bytes": 0
+    },
+    {
+      "cpu_max_applied": false,
+      "cpu_usage_nanoseconds": 425287000,
+      "deadline_fired": false,
+      "exec_main_code": "1",
+      "exec_main_status": "0",
+      "memory_events": {
+        "oom": 0,
+        "oom_kill": 0
+      },
+      "memory_peak_bytes": 359534592,
+      "phase": "comparator-preflight:cgroup",
+      "pids_events_max": 0,
+      "rlimits_applied": {
+        "FSIZE": 1099511627776,
+        "NOFILE": 131072
+      },
+      "supervisor": "cgroup",
+      "supervisor_timeout": false,
+      "systemd_active_state": "inactive",
+      "systemd_result": "success"
+    },
+    {
+      "elapsed_seconds": 0.156,
+      "max_rss_kib": 79576,
+      "memory_source": "cgroup",
+      "peak_tasks_observed": 1,
+      "phase": "comparator-preflight",
+      "returncode": 0,
+      "system_cpu_seconds": 0.081,
+      "user_cpu_seconds": 0.097,
+      "workspace_disk_peak_bytes": 0
+    },
+    {
+      "cpu_max_applied": false,
+      "cpu_usage_nanoseconds": 182226000,
+      "deadline_fired": false,
+      "exec_main_code": "1",
+      "exec_main_status": "0",
+      "memory_events": {
+        "oom": 0,
+        "oom_kill": 0
+      },
+      "memory_peak_bytes": 81743872,
+      "phase": "comparator-preflight:cgroup",
+      "pids_events_max": 0,
+      "rlimits_applied": {
+        "FSIZE": 1099511627776,
+        "NOFILE": 131072
+      },
+      "supervisor": "cgroup",
+      "supervisor_timeout": false,
+      "systemd_active_state": "inactive",
+      "systemd_result": "success"
+    },
+    {
+      "elapsed_seconds": 0.433,
+      "max_rss_kib": 351052,
+      "memory_source": "cgroup",
+      "peak_tasks_observed": 1,
+      "phase": "comparator-preflight",
+      "returncode": 0,
+      "system_cpu_seconds": 0.277,
+      "user_cpu_seconds": 0.177,
+      "workspace_disk_peak_bytes": 0
+    },
+    {
+      "cpu_max_applied": false,
+      "cpu_usage_nanoseconds": 457946000,
+      "deadline_fired": false,
+      "exec_main_code": "1",
+      "exec_main_status": "0",
+      "memory_events": {
+        "oom": 0,
+        "oom_kill": 0
+      },
+      "memory_peak_bytes": 359735296,
+      "phase": "comparator-preflight:cgroup",
+      "pids_events_max": 0,
+      "rlimits_applied": {
+        "FSIZE": 1099511627776,
+        "NOFILE": 131072
+      },
+      "supervisor": "cgroup",
+      "supervisor_timeout": false,
+      "systemd_active_state": "inactive",
+      "systemd_result": "success"
+    },
+    {
+      "elapsed_seconds": 0.156,
+      "max_rss_kib": 79568,
+      "memory_source": "cgroup",
+      "peak_tasks_observed": 1,
+      "phase": "comparator-preflight",
+      "returncode": 0,
+      "system_cpu_seconds": 0.061,
+      "user_cpu_seconds": 0.117,
+      "workspace_disk_peak_bytes": 0
+    },
+    {
+      "cpu_max_applied": false,
+      "cpu_usage_nanoseconds": 181577000,
+      "deadline_fired": false,
+      "exec_main_code": "1",
+      "exec_main_status": "0",
+      "memory_events": {
+        "oom": 0,
+        "oom_kill": 0
+      },
+      "memory_peak_bytes": 81518592,
+      "phase": "comparator-preflight:cgroup",
+      "pids_events_max": 0,
+      "rlimits_applied": {
+        "FSIZE": 1099511627776,
+        "NOFILE": 131072
+      },
+      "supervisor": "cgroup",
+      "supervisor_timeout": false,
+      "systemd_active_state": "inactive",
+      "systemd_result": "success"
+    },
+    {
+      "elapsed_seconds": 0.436,
+      "max_rss_kib": 352060,
+      "memory_source": "cgroup",
+      "peak_tasks_observed": 1,
+      "phase": "comparator-preflight",
+      "returncode": 0,
+      "system_cpu_seconds": 0.276,
+      "user_cpu_seconds": 0.183,
+      "workspace_disk_peak_bytes": 0
+    },
+    {
+      "cpu_max_applied": false,
+      "cpu_usage_nanoseconds": 463116000,
+      "deadline_fired": false,
+      "exec_main_code": "1",
+      "exec_main_status": "0",
+      "memory_events": {
+        "oom": 0,
+        "oom_kill": 0
+      },
+      "memory_peak_bytes": 360767488,
+      "phase": "comparator-preflight:cgroup",
+      "pids_events_max": 0,
+      "rlimits_applied": {
+        "FSIZE": 1099511627776,
+        "NOFILE": 131072
+      },
+      "supervisor": "cgroup",
+      "supervisor_timeout": false,
+      "systemd_active_state": "inactive",
+      "systemd_result": "success"
+    },
+    {
+      "elapsed_seconds": 0.151,
+      "max_rss_kib": 53328,
+      "memory_source": "cgroup",
+      "peak_tasks_observed": 1,
+      "phase": "comparator-preflight",
+      "returncode": 0,
+      "system_cpu_seconds": 0.044,
+      "user_cpu_seconds": 0.128,
+      "workspace_disk_peak_bytes": 0
+    },
+    {
+      "cpu_max_applied": false,
+      "cpu_usage_nanoseconds": 177063000,
+      "deadline_fired": false,
+      "exec_main_code": "1",
+      "exec_main_status": "0",
+      "memory_events": {
+        "oom": 0,
+        "oom_kill": 0
+      },
+      "memory_peak_bytes": 54648832,
+      "phase": "comparator-preflight:cgroup",
+      "pids_events_max": 0,
+      "rlimits_applied": {
+        "FSIZE": 1099511627776,
+        "NOFILE": 131072
+      },
+      "supervisor": "cgroup",
+      "supervisor_timeout": false,
+      "systemd_active_state": "inactive",
+      "systemd_result": "success"
+    },
+    {
+      "elapsed_seconds": 0.078,
+      "max_rss_kib": 33204,
+      "memory_source": "cgroup",
+      "peak_tasks_observed": 1,
+      "phase": "comparator-preflight",
+      "returncode": 1,
+      "system_cpu_seconds": 0.019,
+      "user_cpu_seconds": 0.079,
+      "workspace_disk_peak_bytes": 0
+    },
+    {
+      "cpu_max_applied": false,
+      "cpu_usage_nanoseconds": 102745000,
+      "deadline_fired": false,
+      "exec_main_code": "1",
+      "exec_main_status": "1",
+      "memory_events": {
+        "oom": 0,
+        "oom_kill": 0
+      },
+      "memory_peak_bytes": 34258944,
+      "phase": "comparator-preflight:cgroup",
+      "pids_events_max": 0,
+      "rlimits_applied": {
+        "FSIZE": 1099511627776,
+        "NOFILE": 131072
+      },
+      "supervisor": "cgroup",
+      "supervisor_timeout": false,
+      "systemd_active_state": "failed",
+      "systemd_result": "exit-code"
+    },
+    {
+      "elapsed_seconds": 0.152,
+      "max_rss_kib": 53608,
+      "memory_source": "cgroup",
+      "peak_tasks_observed": 1,
+      "phase": "comparator-preflight",
+      "returncode": 1,
+      "system_cpu_seconds": 0.032,
+      "user_cpu_seconds": 0.142,
+      "workspace_disk_peak_bytes": 0
+    },
+    {
+      "cpu_max_applied": false,
+      "cpu_usage_nanoseconds": 178110000,
+      "deadline_fired": false,
+      "exec_main_code": "1",
+      "exec_main_status": "1",
+      "memory_events": {
+        "oom": 0,
+        "oom_kill": 0
+      },
+      "memory_peak_bytes": 55152640,
+      "phase": "comparator-preflight:cgroup",
+      "pids_events_max": 0,
+      "rlimits_applied": {
+        "FSIZE": 1099511627776,
+        "NOFILE": 131072
+      },
+      "supervisor": "cgroup",
+      "supervisor_timeout": false,
+      "systemd_active_state": "failed",
+      "systemd_result": "exit-code"
+    },
+    {
+      "elapsed_seconds": 0.077,
+      "max_rss_kib": 32636,
+      "memory_source": "cgroup",
+      "peak_tasks_observed": 1,
+      "phase": "comparator-preflight",
+      "returncode": 1,
+      "system_cpu_seconds": 0.037,
+      "user_cpu_seconds": 0.061,
+      "workspace_disk_peak_bytes": 0
+    },
+    {
+      "cpu_max_applied": false,
+      "cpu_usage_nanoseconds": 102050000,
+      "deadline_fired": false,
+      "exec_main_code": "1",
+      "exec_main_status": "1",
+      "memory_events": {
+        "oom": 0,
+        "oom_kill": 0
+      },
+      "memory_peak_bytes": 33677312,
+      "phase": "comparator-preflight:cgroup",
+      "pids_events_max": 0,
+      "rlimits_applied": {
+        "FSIZE": 1099511627776,
+        "NOFILE": 131072
+      },
+      "supervisor": "cgroup",
+      "supervisor_timeout": false,
+      "systemd_active_state": "failed",
+      "systemd_result": "exit-code"
+    },
+    {
+      "elapsed_seconds": 0.11,
+      "max_rss_kib": 73596,
+      "memory_source": "cgroup",
+      "peak_tasks_observed": 1,
+      "phase": "comparator-preflight",
+      "returncode": 0,
+      "system_cpu_seconds": 0.02,
+      "user_cpu_seconds": 0.16,
+      "workspace_disk_peak_bytes": 0
+    },
+    {
+      "cpu_max_applied": false,
+      "cpu_usage_nanoseconds": 184289000,
+      "deadline_fired": false,
+      "exec_main_code": "1",
+      "exec_main_status": "0",
+      "memory_events": {
+        "oom": 0,
+        "oom_kill": 0
+      },
+      "memory_peak_bytes": 75620352,
+      "phase": "comparator-preflight:cgroup",
+      "pids_events_max": 0,
+      "rlimits_applied": {
+        "FSIZE": 1099511627776,
+        "NOFILE": 131072
+      },
+      "supervisor": "cgroup",
+      "supervisor_timeout": false,
+      "systemd_active_state": "inactive",
+      "systemd_result": "success"
+    },
+    {
+      "elapsed_seconds": 0.11,
+      "max_rss_kib": 73588,
+      "memory_source": "cgroup",
+      "peak_tasks_observed": 1,
+      "phase": "comparator-preflight",
+      "returncode": 0,
+      "system_cpu_seconds": 0.028,
+      "user_cpu_seconds": 0.153,
+      "workspace_disk_peak_bytes": 0
+    },
+    {
+      "cpu_max_applied": false,
+      "cpu_usage_nanoseconds": 184670000,
+      "deadline_fired": false,
+      "exec_main_code": "1",
+      "exec_main_status": "0",
+      "memory_events": {
+        "oom": 0,
+        "oom_kill": 0
+      },
+      "memory_peak_bytes": 75612160,
+      "phase": "comparator-preflight:cgroup",
+      "pids_events_max": 0,
+      "rlimits_applied": {
+        "FSIZE": 1099511627776,
+        "NOFILE": 131072
+      },
+      "supervisor": "cgroup",
+      "supervisor_timeout": false,
+      "systemd_active_state": "inactive",
+      "systemd_result": "success"
+    },
+    {
+      "elapsed_seconds": 0.018,
+      "max_rss_kib": 13344,
+      "memory_source": "cgroup",
+      "peak_tasks_observed": 1,
+      "phase": "comparator-preflight",
+      "returncode": 0,
+      "system_cpu_seconds": 0.007,
+      "user_cpu_seconds": 0.043,
+      "workspace_disk_peak_bytes": 0
+    },
+    {
+      "cpu_max_applied": false,
+      "cpu_usage_nanoseconds": 53641000,
+      "deadline_fired": false,
+      "exec_main_code": "1",
+      "exec_main_status": "0",
+      "memory_events": {
+        "oom": 0,
+        "oom_kill": 0
+      },
+      "memory_peak_bytes": 11792384,
+      "phase": "comparator-preflight:cgroup",
+      "pids_events_max": 0,
+      "rlimits_applied": {
+        "FSIZE": 1099511627776,
+        "NOFILE": 131072
+      },
+      "supervisor": "cgroup",
+      "supervisor_timeout": false,
+      "systemd_active_state": "inactive",
+      "systemd_result": "success"
+    },
+    {
+      "elapsed_seconds": 0.035,
+      "max_rss_kib": 47224,
+      "memory_source": "cgroup",
+      "peak_tasks_observed": 1,
+      "phase": "comparator-preflight",
+      "returncode": 1,
+      "system_cpu_seconds": 0.017,
+      "user_cpu_seconds": 0.038,
+      "workspace_disk_peak_bytes": 0
+    },
+    {
+      "cpu_max_applied": false,
+      "cpu_usage_nanoseconds": 58754000,
+      "deadline_fired": false,
+      "exec_main_code": "1",
+      "exec_main_status": "1",
+      "memory_events": {
+        "oom": 0,
+        "oom_kill": 0
+      },
+      "memory_peak_bytes": 48615424,
+      "phase": "comparator-preflight:cgroup",
+      "pids_events_max": 0,
+      "rlimits_applied": {
+        "FSIZE": 1099511627776,
+        "NOFILE": 131072
+      },
+      "supervisor": "cgroup",
+      "supervisor_timeout": false,
+      "systemd_active_state": "failed",
+      "systemd_result": "exit-code"
+    },
+    {
+      "elapsed_seconds": 0.034,
+      "max_rss_kib": 47228,
+      "memory_source": "cgroup",
+      "peak_tasks_observed": 1,
+      "phase": "comparator-preflight",
+      "returncode": 1,
+      "system_cpu_seconds": 0.017,
+      "user_cpu_seconds": 0.038,
+      "workspace_disk_peak_bytes": 0
+    },
+    {
+      "cpu_max_applied": false,
+      "cpu_usage_nanoseconds": 58526000,
+      "deadline_fired": false,
+      "exec_main_code": "1",
+      "exec_main_status": "1",
+      "memory_events": {
+        "oom": 0,
+        "oom_kill": 0
+      },
+      "memory_peak_bytes": 48619520,
+      "phase": "comparator-preflight:cgroup",
+      "pids_events_max": 0,
+      "rlimits_applied": {
+        "FSIZE": 1099511627776,
+        "NOFILE": 131072
+      },
+      "supervisor": "cgroup",
+      "supervisor_timeout": false,
+      "systemd_active_state": "failed",
+      "systemd_result": "exit-code"
+    },
+    {
+      "elapsed_seconds": 0.02,
+      "max_rss_kib": 13448,
+      "memory_source": "cgroup",
+      "peak_tasks_observed": 1,
+      "phase": "comparator-preflight",
+      "returncode": 101,
+      "system_cpu_seconds": 0.013,
+      "user_cpu_seconds": 0.038,
+      "workspace_disk_peak_bytes": 0
+    },
+    {
+      "cpu_max_applied": false,
+      "cpu_usage_nanoseconds": 53639000,
+      "deadline_fired": false,
+      "exec_main_code": "1",
+      "exec_main_status": "101",
+      "memory_events": {
+        "oom": 0,
+        "oom_kill": 0
+      },
+      "memory_peak_bytes": 11763712,
+      "phase": "comparator-preflight:cgroup",
+      "pids_events_max": 0,
+      "rlimits_applied": {
+        "FSIZE": 1099511627776,
+        "NOFILE": 131072
+      },
+      "supervisor": "cgroup",
+      "supervisor_timeout": false,
+      "systemd_active_state": "failed",
+      "systemd_result": "exit-code"
+    },
+    {
+      "elapsed_seconds": 1.306,
+      "max_rss_kib": 149160,
+      "memory_source": "cgroup",
+      "peak_tasks_observed": 3,
+      "phase": "module-resolution",
+      "returncode": 0,
+      "system_cpu_seconds": 0.385,
+      "user_cpu_seconds": 0.986,
+      "workspace_disk_peak_bytes": 745472
+    },
+    {
+      "cpu_max_applied": false,
+      "cpu_usage_nanoseconds": 1375114000,
+      "deadline_fired": false,
+      "exec_main_code": "1",
+      "exec_main_status": "0",
+      "memory_events": {
+        "oom": 0,
+        "oom_kill": 0
+      },
+      "memory_peak_bytes": 152997888,
+      "phase": "module-resolution:cgroup",
+      "pids_events_max": 0,
+      "rlimits_applied": {
+        "FSIZE": 1099511627776,
+        "NOFILE": 131072
+      },
+      "supervisor": "cgroup",
+      "supervisor_timeout": false,
+      "systemd_active_state": "inactive",
+      "systemd_result": "success"
+    },
+    {
+      "elapsed_seconds": 0.037,
+      "max_rss_kib": 24116,
+      "memory_source": "cgroup",
+      "peak_tasks_observed": 1,
+      "phase": "module-resolution",
+      "returncode": 0,
+      "system_cpu_seconds": 0.036,
+      "user_cpu_seconds": 0.024,
+      "workspace_disk_peak_bytes": 0
+    },
+    {
+      "cpu_max_applied": false,
+      "cpu_usage_nanoseconds": 64259000,
+      "deadline_fired": false,
+      "exec_main_code": "1",
+      "exec_main_status": "0",
+      "memory_events": {
+        "oom": 0,
+        "oom_kill": 0
+      },
+      "memory_peak_bytes": 24952832,
+      "phase": "module-resolution:cgroup",
+      "pids_events_max": 0,
+      "rlimits_applied": {
+        "FSIZE": 1099511627776,
+        "NOFILE": 131072
+      },
+      "supervisor": "cgroup",
+      "supervisor_timeout": false,
+      "systemd_active_state": "inactive",
+      "systemd_result": "success"
+    },
+    {
+      "elapsed_seconds": 23.209,
+      "max_rss_kib": 8760236,
+      "memory_source": "cgroup",
+      "peak_tasks_observed": 3,
+      "phase": "trusted-cache",
+      "returncode": 0,
+      "system_cpu_seconds": 60.867,
+      "user_cpu_seconds": 44.253,
+      "workspace_disk_peak_bytes": 8009170944
+    },
+    {
+      "cpu_max_applied": false,
+      "cpu_usage_nanoseconds": 105124254000,
+      "deadline_fired": false,
+      "exec_main_code": "1",
+      "exec_main_status": "0",
+      "memory_events": {
+        "oom": 0,
+        "oom_kill": 0
+      },
+      "memory_peak_bytes": 8970739712,
+      "phase": "trusted-cache:cgroup",
+      "pids_events_max": 0,
+      "rlimits_applied": {
+        "FSIZE": 1099511627776,
+        "NOFILE": 131072
+      },
+      "supervisor": "cgroup",
+      "supervisor_timeout": false,
+      "systemd_active_state": "inactive",
+      "systemd_result": "success"
+    },
+    {
+      "elapsed_seconds": 2.721,
+      "max_rss_kib": 283112,
+      "memory_source": "cgroup",
+      "peak_tasks_observed": 3,
+      "phase": "trusted-cache",
+      "returncode": 0,
+      "system_cpu_seconds": 2.788,
+      "user_cpu_seconds": 3.565,
+      "workspace_disk_peak_bytes": 1519616
+    },
+    {
+      "cpu_max_applied": false,
+      "cpu_usage_nanoseconds": 6358499000,
+      "deadline_fired": false,
+      "exec_main_code": "1",
+      "exec_main_status": "0",
+      "memory_events": {
+        "oom": 0,
+        "oom_kill": 0
+      },
+      "memory_peak_bytes": 290164736,
+      "phase": "trusted-cache:cgroup",
+      "pids_events_max": 0,
+      "rlimits_applied": {
+        "FSIZE": 1099511627776,
+        "NOFILE": 131072
+      },
+      "supervisor": "cgroup",
+      "supervisor_timeout": false,
+      "systemd_active_state": "inactive",
+      "systemd_result": "success"
+    },
+    {
+      "elapsed_seconds": 1.68,
+      "max_rss_kib": 147000,
+      "memory_source": "cgroup",
+      "peak_tasks_observed": 3,
+      "phase": "trusted-cache",
+      "returncode": 0,
+      "system_cpu_seconds": 0.516,
+      "user_cpu_seconds": 1.125,
+      "workspace_disk_peak_bytes": 8192
+    },
+    {
+      "cpu_max_applied": false,
+      "cpu_usage_nanoseconds": 1646200000,
+      "deadline_fired": false,
+      "exec_main_code": "1",
+      "exec_main_status": "0",
+      "memory_events": {
+        "oom": 0,
+        "oom_kill": 0
+      },
+      "memory_peak_bytes": 150568960,
+      "phase": "trusted-cache:cgroup",
+      "pids_events_max": 0,
+      "rlimits_applied": {
+        "FSIZE": 1099511627776,
+        "NOFILE": 131072
+      },
+      "supervisor": "cgroup",
+      "supervisor_timeout": false,
+      "systemd_active_state": "inactive",
+      "systemd_result": "success"
+    },
+    {
+      "elapsed_seconds": 0.558,
+      "max_rss_kib": 185236,
+      "memory_source": "cgroup",
+      "peak_tasks_observed": 1,
+      "phase": "canonical-challenge",
+      "returncode": 0,
+      "system_cpu_seconds": 0.206,
+      "user_cpu_seconds": 0.376,
+      "workspace_disk_peak_bytes": 0
+    },
+    {
+      "cpu_max_applied": false,
+      "cpu_usage_nanoseconds": 587049000,
+      "deadline_fired": false,
+      "exec_main_code": "1",
+      "exec_main_status": "0",
+      "memory_events": {
+        "oom": 0,
+        "oom_kill": 0
+      },
+      "memory_peak_bytes": 189722624,
+      "phase": "canonical-challenge:cgroup",
+      "pids_events_max": 0,
+      "rlimits_applied": {
+        "FSIZE": 1099511627776,
+        "NOFILE": 131072
+      },
+      "supervisor": "cgroup",
+      "supervisor_timeout": false,
+      "systemd_active_state": "inactive",
+      "systemd_result": "success"
+    },
+    {
+      "elapsed_seconds": 0.034,
+      "max_rss_kib": 24104,
+      "memory_source": "cgroup",
+      "peak_tasks_observed": 1,
+      "phase": "canonical-challenge",
+      "returncode": 0,
+      "system_cpu_seconds": 0.027,
+      "user_cpu_seconds": 0.027,
+      "workspace_disk_peak_bytes": 0
+    },
+    {
+      "cpu_max_applied": false,
+      "cpu_usage_nanoseconds": 58864000,
+      "deadline_fired": false,
+      "exec_main_code": "1",
+      "exec_main_status": "0",
+      "memory_events": {
+        "oom": 0,
+        "oom_kill": 0
+      },
+      "memory_peak_bytes": 24940544,
+      "phase": "canonical-challenge:cgroup",
+      "pids_events_max": 0,
+      "rlimits_applied": {
+        "FSIZE": 1099511627776,
+        "NOFILE": 131072
+      },
+      "supervisor": "cgroup",
+      "supervisor_timeout": false,
+      "systemd_active_state": "inactive",
+      "systemd_result": "success"
+    },
+    {
+      "elapsed_seconds": 0.035,
+      "max_rss_kib": 24068,
+      "memory_source": "cgroup",
+      "peak_tasks_observed": 1,
+      "phase": "canonical-challenge",
+      "returncode": 0,
+      "system_cpu_seconds": 0.029,
+      "user_cpu_seconds": 0.025,
+      "workspace_disk_peak_bytes": 0
+    },
+    {
+      "cpu_max_applied": false,
+      "cpu_usage_nanoseconds": 59186000,
+      "deadline_fired": false,
+      "exec_main_code": "1",
+      "exec_main_status": "0",
+      "memory_events": {
+        "oom": 0,
+        "oom_kill": 0
+      },
+      "memory_peak_bytes": 24686592,
+      "phase": "canonical-challenge:cgroup",
+      "pids_events_max": 0,
+      "rlimits_applied": {
+        "FSIZE": 1099511627776,
+        "NOFILE": 131072
+      },
+      "supervisor": "cgroup",
+      "supervisor_timeout": false,
+      "systemd_active_state": "inactive",
+      "systemd_result": "success"
+    },
+    {
+      "elapsed_seconds": 0.012,
+      "max_rss_kib": 13160,
+      "memory_source": "cgroup",
+      "peak_tasks_observed": 1,
+      "phase": "confinement-final",
+      "returncode": 0,
+      "system_cpu_seconds": 0.016,
+      "user_cpu_seconds": 0.016,
+      "workspace_disk_peak_bytes": 0
+    },
+    {
+      "cpu_max_applied": false,
+      "cpu_usage_nanoseconds": 34986000,
+      "deadline_fired": false,
+      "exec_main_code": "1",
+      "exec_main_status": "0",
+      "memory_events": {
+        "oom": 0,
+        "oom_kill": 0
+      },
+      "memory_peak_bytes": 9322496,
+      "phase": "confinement-final:cgroup",
+      "pids_events_max": 0,
+      "rlimits_applied": {
+        "FSIZE": 1099511627776,
+        "NOFILE": 131072
+      },
+      "supervisor": "cgroup",
+      "supervisor_timeout": false,
+      "systemd_active_state": "inactive",
+      "systemd_result": "success"
+    },
+    {
+      "elapsed_seconds": 0.023,
+      "max_rss_kib": 13168,
+      "memory_source": "cgroup",
+      "peak_tasks_observed": 1,
+      "phase": "confinement-final",
+      "returncode": 0,
+      "system_cpu_seconds": 0.026,
+      "user_cpu_seconds": 0.018,
+      "workspace_disk_peak_bytes": 0
+    },
+    {
+      "cpu_max_applied": false,
+      "cpu_usage_nanoseconds": 46906000,
+      "deadline_fired": false,
+      "exec_main_code": "1",
+      "exec_main_status": "0",
+      "memory_events": {
+        "oom": 0,
+        "oom_kill": 0
+      },
+      "memory_peak_bytes": 13721600,
+      "phase": "confinement-final:cgroup",
+      "pids_events_max": 0,
+      "rlimits_applied": {
+        "FSIZE": 1099511627776,
+        "NOFILE": 131072
+      },
+      "supervisor": "cgroup",
+      "supervisor_timeout": false,
+      "systemd_active_state": "inactive",
+      "systemd_result": "success"
+    },
+    {
+      "elapsed_seconds": 0.012,
+      "max_rss_kib": 13376,
+      "memory_source": "cgroup",
+      "peak_tasks_observed": 1,
+      "phase": "confinement-final",
+      "returncode": 1,
+      "system_cpu_seconds": 0.02,
+      "user_cpu_seconds": 0.012,
+      "workspace_disk_peak_bytes": 0
+    },
+    {
+      "cpu_max_applied": false,
+      "cpu_usage_nanoseconds": 35252000,
+      "deadline_fired": false,
+      "exec_main_code": "1",
+      "exec_main_status": "1",
+      "memory_events": {
+        "oom": 0,
+        "oom_kill": 0
+      },
+      "memory_peak_bytes": 9314304,
+      "phase": "confinement-final:cgroup",
+      "pids_events_max": 0,
+      "rlimits_applied": {
+        "FSIZE": 1099511627776,
+        "NOFILE": 131072
+      },
+      "supervisor": "cgroup",
+      "supervisor_timeout": false,
+      "systemd_active_state": "failed",
+      "systemd_result": "exit-code"
+    },
+    {
+      "elapsed_seconds": 0.027,
+      "max_rss_kib": 13392,
+      "memory_source": "cgroup",
+      "peak_tasks_observed": 1,
+      "phase": "confinement-final",
+      "returncode": 0,
+      "system_cpu_seconds": 0.021,
+      "user_cpu_seconds": 0.029,
+      "workspace_disk_peak_bytes": 0
+    },
+    {
+      "cpu_max_applied": false,
+      "cpu_usage_nanoseconds": 53470000,
+      "deadline_fired": false,
+      "exec_main_code": "1",
+      "exec_main_status": "0",
+      "memory_events": {
+        "oom": 0,
+        "oom_kill": 0
+      },
+      "memory_peak_bytes": 13971456,
+      "phase": "confinement-final:cgroup",
+      "pids_events_max": 0,
+      "rlimits_applied": {
+        "FSIZE": 1099511627776,
+        "NOFILE": 131072
+      },
+      "supervisor": "cgroup",
+      "supervisor_timeout": false,
+      "systemd_active_state": "inactive",
+      "systemd_result": "success"
+    },
+    {
+      "elapsed_seconds": 0.026,
+      "max_rss_kib": 13412,
+      "memory_source": "cgroup",
+      "peak_tasks_observed": 1,
+      "phase": "confinement-final",
+      "returncode": 0,
+      "system_cpu_seconds": 0.02,
+      "user_cpu_seconds": 0.028,
+      "workspace_disk_peak_bytes": 0
+    },
+    {
+      "cpu_max_applied": false,
+      "cpu_usage_nanoseconds": 51726000,
+      "deadline_fired": false,
+      "exec_main_code": "1",
+      "exec_main_status": "0",
+      "memory_events": {
+        "oom": 0,
+        "oom_kill": 0
+      },
+      "memory_peak_bytes": 13991936,
+      "phase": "confinement-final:cgroup",
+      "pids_events_max": 0,
+      "rlimits_applied": {
+        "FSIZE": 1099511627776,
+        "NOFILE": 131072
+      },
+      "supervisor": "cgroup",
+      "supervisor_timeout": false,
+      "systemd_active_state": "inactive",
+      "systemd_result": "success"
+    },
+    {
+      "elapsed_seconds": 0.027,
+      "max_rss_kib": 13400,
+      "memory_source": "cgroup",
+      "peak_tasks_observed": 1,
+      "phase": "confinement-final",
+      "returncode": 1,
+      "system_cpu_seconds": 0.03,
+      "user_cpu_seconds": 0.019,
+      "workspace_disk_peak_bytes": 0
+    },
+    {
+      "cpu_max_applied": false,
+      "cpu_usage_nanoseconds": 53061000,
+      "deadline_fired": false,
+      "exec_main_code": "1",
+      "exec_main_status": "1",
+      "memory_events": {
+        "oom": 0,
+        "oom_kill": 0
+      },
+      "memory_peak_bytes": 13979648,
+      "phase": "confinement-final:cgroup",
+      "pids_events_max": 0,
+      "rlimits_applied": {
+        "FSIZE": 1099511627776,
+        "NOFILE": 131072
+      },
+      "supervisor": "cgroup",
+      "supervisor_timeout": false,
+      "systemd_active_state": "failed",
+      "systemd_result": "exit-code"
+    },
+    {
+      "elapsed_seconds": 0.028,
+      "max_rss_kib": 13400,
+      "memory_source": "cgroup",
+      "peak_tasks_observed": 1,
+      "phase": "confinement-final",
+      "returncode": 1,
+      "system_cpu_seconds": 0.029,
+      "user_cpu_seconds": 0.021,
+      "workspace_disk_peak_bytes": 0
+    },
+    {
+      "cpu_max_applied": false,
+      "cpu_usage_nanoseconds": 54317000,
+      "deadline_fired": false,
+      "exec_main_code": "1",
+      "exec_main_status": "1",
+      "memory_events": {
+        "oom": 0,
+        "oom_kill": 0
+      },
+      "memory_peak_bytes": 13979648,
+      "phase": "confinement-final:cgroup",
+      "pids_events_max": 0,
+      "rlimits_applied": {
+        "FSIZE": 1099511627776,
+        "NOFILE": 131072
+      },
+      "supervisor": "cgroup",
+      "supervisor_timeout": false,
+      "systemd_active_state": "failed",
+      "systemd_result": "exit-code"
+    },
+    {
+      "elapsed_seconds": 0.024,
+      "max_rss_kib": 13384,
+      "memory_source": "cgroup",
+      "peak_tasks_observed": 1,
+      "phase": "confinement-final",
+      "returncode": 1,
+      "system_cpu_seconds": 0.013,
+      "user_cpu_seconds": 0.034,
+      "workspace_disk_peak_bytes": 0
+    },
+    {
+      "cpu_max_applied": false,
+      "cpu_usage_nanoseconds": 50566000,
+      "deadline_fired": false,
+      "exec_main_code": "1",
+      "exec_main_status": "1",
+      "memory_events": {
+        "oom": 0,
+        "oom_kill": 0
+      },
+      "memory_peak_bytes": 13201408,
+      "phase": "confinement-final:cgroup",
+      "pids_events_max": 0,
+      "rlimits_applied": {
+        "FSIZE": 1099511627776,
+        "NOFILE": 131072
+      },
+      "supervisor": "cgroup",
+      "supervisor_timeout": false,
+      "systemd_active_state": "failed",
+      "systemd_result": "exit-code"
+    },
+    {
+      "elapsed_seconds": 0.951,
+      "max_rss_kib": 111368,
+      "memory_source": "cgroup",
+      "peak_tasks_observed": 1,
+      "phase": "candidate-configuration",
+      "returncode": 0,
+      "system_cpu_seconds": 0.497,
+      "user_cpu_seconds": 0.51,
+      "workspace_disk_peak_bytes": 0
+    },
+    {
+      "cpu_max_applied": false,
+      "cpu_usage_nanoseconds": 1011475000,
+      "deadline_fired": false,
+      "exec_main_code": "1",
+      "exec_main_status": "0",
+      "memory_events": {
+        "oom": 0,
+        "oom_kill": 0
+      },
+      "memory_peak_bytes": 114298880,
+      "phase": "candidate-configuration:cgroup",
+      "pids_events_max": 0,
+      "rlimits_applied": {
+        "FSIZE": 1099511627776,
+        "NOFILE": 131072
+      },
+      "supervisor": "cgroup",
+      "supervisor_timeout": false,
+      "systemd_active_state": "inactive",
+      "systemd_result": "success"
+    },
+    {
+      "elapsed_seconds": 0.951,
+      "max_rss_kib": 112164,
+      "memory_source": "cgroup",
+      "peak_tasks_observed": 1,
+      "phase": "candidate-configuration",
+      "returncode": 0,
+      "system_cpu_seconds": 0.502,
+      "user_cpu_seconds": 0.498,
+      "workspace_disk_peak_bytes": 0
+    },
+    {
+      "cpu_max_applied": false,
+      "cpu_usage_nanoseconds": 1005066000,
+      "deadline_fired": false,
+      "exec_main_code": "1",
+      "exec_main_status": "0",
+      "memory_events": {
+        "oom": 0,
+        "oom_kill": 0
+      },
+      "memory_peak_bytes": 114896896,
+      "phase": "candidate-configuration:cgroup",
+      "pids_events_max": 0,
+      "rlimits_applied": {
+        "FSIZE": 1099511627776,
+        "NOFILE": 131072
+      },
+      "supervisor": "cgroup",
+      "supervisor_timeout": false,
+      "systemd_active_state": "inactive",
+      "systemd_result": "success"
+    },
+    {
+      "elapsed_seconds": 1.198,
+      "max_rss_kib": 453496,
+      "memory_source": "cgroup",
+      "peak_tasks_observed": 3,
+      "phase": "challenge-export",
+      "returncode": 0,
+      "system_cpu_seconds": 0.517,
+      "user_cpu_seconds": 0.702,
+      "workspace_disk_peak_bytes": 8749056
+    },
+    {
+      "cpu_max_applied": false,
+      "cpu_usage_nanoseconds": 1224107000,
+      "deadline_fired": false,
+      "exec_main_code": "1",
+      "exec_main_status": "0",
+      "memory_events": {
+        "oom": 0,
+        "oom_kill": 0
+      },
+      "memory_peak_bytes": 464637952,
+      "phase": "challenge-export:cgroup",
+      "pids_events_max": 0,
+      "rlimits_applied": {
+        "FSIZE": 1099511627776,
+        "NOFILE": 131072
+      },
+      "supervisor": "cgroup",
+      "supervisor_timeout": false,
+      "systemd_active_state": "inactive",
+      "systemd_result": "success"
+    },
+    {
+      "elapsed_seconds": 85.459,
+      "max_rss_kib": 2954888,
+      "memory_source": "cgroup",
+      "peak_tasks_observed": 3,
+      "phase": "solution-build",
+      "returncode": 0,
+      "system_cpu_seconds": 85.748,
+      "user_cpu_seconds": 369.212,
+      "workspace_disk_peak_bytes": 454062080
+    },
+    {
+      "cpu_max_applied": false,
+      "cpu_usage_nanoseconds": 454964775000,
+      "deadline_fired": false,
+      "exec_main_code": "1",
+      "exec_main_status": "0",
+      "memory_events": {
+        "oom": 0,
+        "oom_kill": 0
+      },
+      "memory_peak_bytes": 3026063360,
+      "phase": "solution-build:cgroup",
+      "pids_events_max": 0,
+      "rlimits_applied": {
+        "FSIZE": 1099511627776,
+        "NOFILE": 131072
+      },
+      "supervisor": "cgroup",
+      "supervisor_timeout": false,
+      "systemd_active_state": "inactive",
+      "systemd_result": "success"
+    },
+    {
+      "elapsed_seconds": 11.956,
+      "max_rss_kib": 1110984,
+      "memory_source": "cgroup",
+      "peak_tasks_observed": 3,
+      "phase": "solution-export",
+      "returncode": 0,
+      "system_cpu_seconds": 1.148,
+      "user_cpu_seconds": 10.824,
+      "workspace_disk_peak_bytes": 339812352
+    },
+    {
+      "cpu_max_applied": false,
+      "cpu_usage_nanoseconds": 11976674000,
+      "deadline_fired": false,
+      "exec_main_code": "1",
+      "exec_main_status": "0",
+      "memory_events": {
+        "oom": 0,
+        "oom_kill": 0
+      },
+      "memory_peak_bytes": 1137905664,
+      "phase": "solution-export:cgroup",
+      "pids_events_max": 0,
+      "rlimits_applied": {
+        "FSIZE": 1099511627776,
+        "NOFILE": 131072
+      },
+      "supervisor": "cgroup",
+      "supervisor_timeout": false,
+      "systemd_active_state": "inactive",
+      "systemd_result": "success"
+    },
+    {
+      "elapsed_seconds": 45.094,
+      "max_rss_kib": 1005412,
+      "memory_source": "cgroup",
+      "peak_tasks_observed": 3,
+      "phase": "comparator",
+      "returncode": 0,
+      "system_cpu_seconds": 0.316,
+      "user_cpu_seconds": 44.79,
+      "workspace_disk_peak_bytes": 12288
+    },
+    {
+      "cpu_max_applied": false,
+      "cpu_usage_nanoseconds": 45110997000,
+      "deadline_fired": false,
+      "exec_main_code": "1",
+      "exec_main_status": "0",
+      "memory_events": {
+        "oom": 0,
+        "oom_kill": 0
+      },
+      "memory_peak_bytes": 1029799936,
+      "phase": "comparator:cgroup",
+      "pids_events_max": 0,
+      "rlimits_applied": {
+        "FSIZE": 1099511627776,
+        "NOFILE": 131072
+      },
+      "supervisor": "cgroup",
+      "supervisor_timeout": false,
+      "systemd_active_state": "inactive",
+      "systemd_result": "success"
+    },
+    {
+      "elapsed_seconds": 6.77,
+      "max_rss_kib": 420956,
+      "memory_source": "cgroup",
+      "peak_tasks_observed": 3,
+      "phase": "second-kernel",
+      "returncode": 0,
+      "system_cpu_seconds": 0.084,
+      "user_cpu_seconds": 11.803,
+      "workspace_disk_peak_bytes": 0
+    },
+    {
+      "cpu_max_applied": false,
+      "cpu_usage_nanoseconds": 11892167000,
+      "deadline_fired": false,
+      "exec_main_code": "1",
+      "exec_main_status": "0",
+      "memory_events": {
+        "oom": 0,
+        "oom_kill": 0
+      },
+      "memory_peak_bytes": 431099904,
+      "phase": "second-kernel:cgroup",
+      "pids_events_max": 0,
+      "rlimits_applied": {
+        "FSIZE": 1099511627776,
+        "NOFILE": 131072
+      },
+      "supervisor": "cgroup",
+      "supervisor_timeout": false,
+      "systemd_active_state": "inactive",
+      "systemd_result": "success"
+    },
+    {
+      "elapsed_seconds": 7.069,
+      "max_rss_kib": 401364,
+      "memory_source": "cgroup",
+      "peak_tasks_observed": 3,
+      "phase": "nanoda",
+      "returncode": 0,
+      "system_cpu_seconds": 0.272,
+      "user_cpu_seconds": 19.734,
+      "workspace_disk_peak_bytes": 0
+    },
+    {
+      "cpu_max_applied": false,
+      "cpu_usage_nanoseconds": 20010924000,
+      "deadline_fired": false,
+      "exec_main_code": "1",
+      "exec_main_status": "0",
+      "memory_events": {
+        "oom": 0,
+        "oom_kill": 0
+      },
+      "memory_peak_bytes": 411037696,
+      "phase": "nanoda:cgroup",
+      "pids_events_max": 0,
+      "rlimits_applied": {
+        "FSIZE": 1099511627776,
+        "NOFILE": 131072
+      },
+      "supervisor": "cgroup",
+      "supervisor_timeout": false,
+      "systemd_active_state": "inactive",
+      "systemd_result": "success"
+    }
+  ],
+  "schema_version": 2,
+  "solution": {
+    "module": "Solution",
+    "path": "Solution.lean",
+    "sha256": "79465ef3345dd3b6adb4c2e4353181b10b2b2cea78168e0e86f50b7e51aa9b05"
+  },
+  "source": {
+    "bytes": 1261219,
+    "commit": "7d4af8836ede2fdd9893d2f7517d5f7c931b4eca",
+    "repository": "Hiphex/erdos-470-ii",
+    "repository_url": "https://github.com/Hiphex/erdos-470-ii",
+    "tree_url": "https://github.com/Hiphex/erdos-470-ii/tree/7d4af8836ede2fdd9893d2f7517d5f7c931b4eca"
+  },
+  "source_requirements": {
+    "files_checked": 184,
+    "header_parser": "lean --deps-json",
+    "maximum_lines": 10000,
+    "module_required": true,
+    "schema_version": 1
+  },
+  "stage": "complete",
+  "status": "pass",
+  "submission": {
+    "authorization": {
+      "relationship": "maintainer"
+    },
+    "requested_paths": {
+      "comparator_config_path": "comparator.json",
+      "formalization_metadata_path": "",
+      "project_path": ""
+    },
+    "submission_id": "uzw1d4ipadc2"
+  },
+  "tool_digests": {
+    "bwrap": "d0f9306386fc8bb8b810a88f34e2e6dd5ac23509f7037130de288bed2530b0ed",
+    "con-ron": "ef7244959fe53aa85dfab5ce08ae0d53c3830f24258871620c8c10957287d5de",
+    "lake": "8ba83c98f76562d03b8dbc33f1057151ba6cbb121679dde76b2260ccc90495e1",
+    "lean": "bf8d54e4714cc4b03d3f6bb34c83b7202b87e49c8bfcbff6895c085bb90ceb38",
+    "leanchecker": "12c38901cdbfab178f1bf6145dd30012e9a3b2c11ca695292a5884fa3cbaddb6",
+    "leanexport": "f6a6483d518a11b323c28b9bac176d2220df0e9fc3230833815db9586669c074",
+    "nanoda_bin": "cbf13950fc4a48f635a0beceeb5ed32dd82568b870cfd081b6391c1f2cf02ba5"
+  },
+  "toolchain_commit": "eb6cafb7290e8bd5f2937522d8d804f58f02bafc",
+  "verification_profile": {
+    "id": "palomar-namespace-16x32-v1",
+    "limits": {
+      "execution_budget_seconds": 19800,
+      "file_size_max_bytes": 1099511627776,
+      "job_timeout_minutes": 350,
+      "memory_high_percent": 95,
+      "memory_max_percent": 98,
+      "minimum_host_memory_bytes": 30064771072,
+      "minimum_workspace_free_bytes": 21474836480,
+      "open_files_max": 1048576,
+      "tasks_max": 32768
+    },
+    "observed_host": {
+      "architecture": "x86_64",
+      "effective_cpus": 16.0,
+      "memory_bytes": 33715945472,
+      "memory_high_bytes": 32030148198,
+      "memory_max_bytes": 33041626562,
+      "workspace_free_bytes": 167719657472
+    },
+    "runner": {
+      "architecture": "x86_64",
+      "label": "nscloud-ubuntu-24.04-amd64-16x32-with-features",
+      "labels": [
+        "nscloud-ubuntu-24.04-amd64-16x32-with-features",
+        "namespace-features:container.privileged=true"
+      ],
+      "provider": "namespace"
+    },
+    "sha256": "8a124c2d0f369a019e8cb807854b47a9c711f0592ed3bfcda49718dfb457fad0",
+    "trusted_tools": {
+      "bwrap_source_tag": "v0.12.0",
+      "toolchain_floor": "v4.35.0-rc2"
+    }
+  },
+  "warnings": [],
+  "workflow_url": "https://github.com/PalomarRegistry/PalomarSubmission/actions/runs/51980036941",
+  "run_repository": "PalomarRegistry/PalomarSubmission",
+  "pipeline_commit": "e6254aed82dfc3bace3b4a7109c2c29a1cca56e8",
+  "execution_profile": "palomar-namespace-16x32-v1"
+}

@@ -15,7 +15,7 @@ The [counting theorem](lean/Elementary470.lean#L24-L29) gives a lower bound. For
 | Check | Scope and evidence |
 | --- | --- |
 | Lean 4.33.1 on `main` | Both the infinitude and counting theorems passed the project's [fresh kernel replay](lean/replay.txt#L491-L494). The [axiom report](lean/statement.txt#L13-L21) lists only `propext`, `Classical.choice` and `Quot.sound`. |
-| Lean 4.35.0 for Palomar | The [snapshot](https://github.com/Hiphex/erdos-470-ii/tree/7d4af8836ede2fdd9893d2f7517d5f7c931b4eca) passed the [full GitHub preflight](https://github.com/Hiphex/erdos-470-ii/actions/runs/51977833744). Lean, con-ron and NanoDa accepted the infinitude proof. [Report and reproduction steps](verification/README.md). |
+| Lean 4.35.0 for Palomar | The [verification snapshot](https://github.com/Hiphex/erdos-470-ii/tree/7d4af8836ede2fdd9893d2f7517d5f7c931b4eca) passed both [project preflight](https://github.com/Hiphex/erdos-470-ii/actions/runs/51977833744) and [Palomar’s own run](https://github.com/PalomarRegistry/PalomarSubmission/actions/runs/51980036941). Lean, con-ron and NanoDa accepted the infinitude proof. [Reports and reproduction steps](verification/README.md). |
 | [Left to Solve](https://lefttosolve.com/p/Erdos470.erdos_470.parts.ii) | [Pull request #377552](https://github.com/lefttosolve2/open-math-agents/pull/377552) supplies a prime-pair result for an existing reduction. A decision is pending. |
 | Manuscript | The [PDF](elementary.pdf) is a research draft. Its parallel argument awaits independent mathematical review. |
 
