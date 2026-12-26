@@ -1,0 +1,14 @@
+import Solution
+import Weird470.Elementary470
+
+#check StatementCheck.exact_target
+#print axioms StatementCheck.exact_target
+#check Erdos470.Elementary.three_prime_lower_bound
+#print axioms Erdos470.Elementary.three_prime_lower_bound
+#print axioms Erdos470.Elementary.local_prime_theorem
+#print Erdos470.PrimitiveWeird
+#print Erdos470.Elementary.Transfer.three
+#print Nat.Weird
+#print Nat.Pseudoperfect
+example : Set.Infinite {n : ℕ | n.Weird ∧ ∀ d ∈ n.properDivisors, ¬d.Weird} :=
+  StatementCheck.exact_target

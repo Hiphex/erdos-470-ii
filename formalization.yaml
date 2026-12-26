@@ -1,0 +1,145 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/mathlib-initiative/formalization.yaml/main/schema/formalization.schema.json
+version: v0.4
+
+project:
+  name: Infinitely many primitive weird numbers
+  description: >-
+    There are infinitely many primitive weird numbers, answering the infinitude
+    question in Erdős problem 470(ii). A weird number is a positive integer
+    whose proper divisors sum to more than the number itself and for which no
+    subset of those divisors sums to the number. It is primitive if none of its
+    proper divisors is weird. The proof constructs numbers of the form
+    2^k p q with distinct odd primes p and q using a subset-sum obstruction
+    and an unconditional estimate for primes in paired short intervals.
+  authors:
+    - Hiphex
+  responsible_maintainers:
+    - Hiphex
+  license: Apache-2.0
+
+classification:
+  arxiv: [math.NT]
+  msc2020: [11A25, 11N05, 11N36]
+
+sources:
+  - title: Primitive weird numbers from elementary estimates on primes
+    id: https://github.com/Hiphex/erdos-470-ii/blob/d38da1eac959ef7865a84dcc9d487f1026452b6c/elementary.pdf
+    type: paper
+    location: Theorem on the first page, infinitude consequence
+    relationship: formalizes
+    note: >-
+      The project published this parallel research draft and a Lean proof
+      together. The submitted development ports that Lean proof. The draft and
+      Lean proof establish the same infinitude conclusion through different
+      choices in the analytic argument.
+  - title: Erdős problem 470
+    id: https://www.erdosproblems.com/470
+    location: The second question, on the infinitude of primitive weird numbers
+    relationship: background
+    note: The problem listing supplies the target question.
+  - title: On weird and pseudoperfect numbers
+    authors: [S. J. Benkoski, Paul Erdős]
+    id: https://doi.org/10.1090/S0025-5718-1974-0347726-9
+    type: paper
+    location: Mathematics of Computation 28 (1974), 617–623
+    relationship: background
+    note: Historical source on weird and pseudoperfect numbers.
+  - title: On the conditional infiniteness of primitive weird numbers
+    authors: [Giuseppe Melfi]
+    id: https://doi.org/10.1016/j.jnt.2014.07.024
+    type: paper
+    location: Journal of Number Theory 147 (2015), 508–514
+    relationship: background
+    note: >-
+      Melfi studies the same 2^k p q family and derives infinitude under a
+      hypothesis on gaps between consecutive primes. The submitted proof
+      uses its own residue criterion and proves the prime estimate it needs.
+  - title: Primitive weird numbers with a prescribed number of distinct prime factors
+    authors: [Gianluca Amato, Maximilian F. Hasler, Giuseppe Melfi, Maurizio Parton]
+    id: https://hexagonmath.org/pdf/2612.06524v1
+    type: paper
+    location: Version 1, Theorem 1
+    relationship: background
+    note: >-
+      Under the Riemann hypothesis this work proves infinitude and constructs
+      a primitive weird number for each prescribed number of distinct prime
+      factors at least three. The compared theorem here states unconditional
+      infinitude.
+
+related_formalizations:
+  - id: https://github.com/Hiphex/erdos-470-ii/tree/d38da1eac959ef7865a84dcc9d487f1026452b6c
+    relationship: adapts
+    note: >-
+      Original Lean 4.33.1 development, including the same
+      StatementCheck.exact_target. This submission ports the proof to Lean
+      4.35.0 and adds a separate Challenge and Solution for Comparator.
+  - id: https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/ErdosProblems/470.lean#L28-L52
+    relationship: other
+    note: >-
+      The target is the statement of Erdos470.erdos_470.parts.ii with
+      Erdos470.PrimitiveWeird unfolded. The proof develops independently
+      of the catalogue using Mathlib and local proof modules.
+  - id: https://github.com/parton69/primitive-weird-numbers-rh/tree/1cc46e6e60b5aea775291dc987021dd24e2db947
+    relationship: independent
+    note: >-
+      PALOMAR-2026-12-24-000296 formalizes the conditional result of Amato,
+      Hasler, Melfi and Parton, including the prescribed-factor conclusion.
+
+status:
+  scope: >-
+    Comparator selects StatementCheck.exact_target, the unconditional
+    infinitude assertion. The development also includes a lower bound on
+    the count of primitive weird numbers having exactly three distinct prime
+    factors. Part (i), the existence of an odd weird number, is outside the
+    scope of the comparison.
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: [propext, Classical.choice, Quot.sound]
+  main_results:
+    - declaration: StatementCheck.exact_target
+      file: Solution.lean
+      sorry_count: 0
+      axioms: [propext, Classical.choice, Quot.sound]
+      comparator_config: comparator.json
+
+automation:
+  methods:
+    - method: agent
+      framework: OpenAI Codex
+      tool_setup: >-
+        Codex developed the mathematical argument, wrote the Lean
+        formalization and the parallel research draft, ran the original
+        Lean checks, and prepared this port and comparison setup.
+  notes: >-
+    Hiphex initiated and directed the investigation, published the project,
+    and is responsible for maintaining it. The human project credit
+    reflects research direction, publication and maintenance. Codex produced
+    the mathematical argument and Lean source.
+
+fidelity:
+  divergences: >-
+    The compared declaration states the infinitude consequence of the
+    draft's main theorem. The Lean development and the draft use different
+    analytic choices. Formal verification applies to the Lean declarations.
+
+review:
+  status: self-assessed
+  notes: >-
+    Project-side checks of the original version include an audit of the
+    statement against the pinned Formal Conjectures declaration, an axiom
+    report and a fresh Lean kernel replay. Codex ran those checks. The
+    original version and its records are linked in the README.
+
+alignment:
+  namespace: StatementCheck
+  statements:
+    - source: Erdős problem 470(ii) and the infinitude conclusion of the research draft
+      lean: StatementCheck.exact_target
+      module: Solution
+      status: proved
+      note: >-
+        Mathlib's Nat.Weird and Nat.properDivisors express the usual
+        definitions. The compared statement quantifies over natural numbers
+        and has no mathematical hypotheses.
+
+acknowledgements: Lean and Mathlib contributors, the cited authors, and the Formal Conjectures contributors.

@@ -1,0 +1,14 @@
+StatementCheck.exact_target : {n | n.Weird ∧ ∀ d ∈ n.properDivisors, ¬d.Weird}.Infinite
+'StatementCheck.exact_target' depends on axioms: [propext, Classical.choice, Quot.sound]
+Erdos470.Elementary.three_prime_lower_bound :
+  ∃ C, 0 < C ∧ ∀ᶠ (N : ℕ) in Filter.atTop, ↑N ^ (1 / 3) ≤ C * Real.log ↑N * ↑(Erdos470.Elementary.Transfer.three N).card
+'Erdos470.Elementary.three_prime_lower_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos470.Elementary.local_prime_theorem' depends on axioms: [propext, Classical.choice, Quot.sound]
+def Erdos470.PrimitiveWeird : ℕ → Prop :=
+fun n => n.Weird ∧ ∀ d ∈ n.properDivisors, ¬d.Weird
+def Erdos470.Elementary.Transfer.three : ℕ → Finset ℕ :=
+fun N => {n ∈ Finset.Icc 1 N | Erdos470.PrimitiveWeird n ∧ n.primeFactors.card = 3}
+def Nat.Weird : ℕ → Prop :=
+fun n => n.Abundant ∧ ¬n.Pseudoperfect
+def Nat.Pseudoperfect : ℕ → Prop :=
+fun n => 0 < n ∧ ∃ s ⊆ n.properDivisors, ∑ i ∈ s, i = n
