@@ -1,0 +1,521 @@
+Building 186 proof files in a fresh directory
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+Cyclic baf78b1cbcff8d3123ceb79926479507149c049ceb36e7254183fbfd2845a571
+'PrimeReduction.Cyclic.phase_neg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PrimeReduction.Cyclic.stdAddChar_int' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PrimeReduction.Cyclic.le_norm_phase_sub_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PrimeReduction.Cyclic.norm_phase_sub_one_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+UpperSieve db5e455c8efd41d7a90a9bcd5c1f005b91efe6d8e9b870b4c858f7862566916a
+'UpperSieve.log_le_two_G' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UpperSieve.sifted_mul_G_sq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UpperSieve.sifted_mul_G' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UpperSieve.sifted_card_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UpperSieve.sifted_at_scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UpperSieve.prime_card_at_scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+Elementary b7fbe39431e3ed739c561c494f34da1a9f5039c64f656056c24c5e70f6dc19b7
+RoughFactors 7815cedc8c691ebcc425b82fe32b5802ffafe423f4fa4ee5d00a576a975f5949
+'Erdos470.Elementary.divisor_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos470.Elementary.rho_at_scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+RoughMass aa2d97df17f23ebd20e108cacc3793cc377b177f2b04584ab4acc60fdbf46f4f
+DirichletLog 0f786474141b734bec1a0f60ef3e43ad1065d39d257eff11c4dba995f381310e
+'Erdos470.Elementary.DLog.formula' depends on axioms: [propext, Classical.choice, Quot.sound]
+OrderedFactors 2bb7c47904f3859a0c52002bac24bb805a54aa2bd88ebc19a878df196045de23
+'Erdos470.Elementary.DLog.formula_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+SieveTarget 04325bb1332b1c029a5ac1d11a058f50253121c49b5ad86edbad6b58b5f3fd3a
+Mertens a926ff0017bdd15e76117a384eabca9e6e973a9c9f173471592727d61fbf6736
+'Erdos470.Elementary.mertens' depends on axioms: [propext, Classical.choice, Quot.sound]
+Brun 3dcf60f467d1eae940b900d623ae244b4ea510f64452d31c60808eda72b869e5
+BrunMean 1353f781833bbbba15f24a095f371513094d4b4c7afcae7c4ad9aa143549c3f7
+'Erdos470.Elementary.Brun.tight_slice' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos470.Elementary.Brun.small.join' depends on axioms: [propext, Classical.choice, Quot.sound]
+BrunSpec 15b54ba2d14076d0984b247f69989410324f438cdc7ad5e9ad2381da807a64df
+'Erdos470.Elementary.Brun.regular_block' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos470.Elementary.Brun.regular.join' depends on axioms: [propext, Classical.choice, Quot.sound]
+BrunBlocks 2b35504c52ae8ef8b4b3954ade40449f2e61146a048e2adc72dd434ba4969ded
+'Erdos470.Elementary.Brun.pack' depends on axioms: [propext, Classical.choice, Quot.sound]
+BrunExpansion 27d9cd4bc9db470787792c0ba498a00ab846ee3baa9b74977eb17e918f43b8a9
+'Erdos470.Elementary.Brun.encode_value' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos470.Elementary.Brun.encode_mean' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos470.Elementary.Brun.encode_spec' depends on axioms: [propext, Classical.choice, Quot.sound]
+BrunWeights fe390dbf0c179302597916df6df949560fa611b139913cce7c3f98288eca068a
+'Erdos470.Elementary.hasWeights' depends on axioms: [propext, Classical.choice, Quot.sound]
+BrunEnergy fa7ae9f21166013deb038e88ccc28dceb4b0984338121b616acfdb4e98e2c8ff
+BrunMajor 8cf5cdb7a926b12455a1fa1585c0b9e4770fea7f3d9f67b3d8413ac4eba5ca16
+'Erdos470.Elementary.hasMajorant' depends on axioms: [propext, Classical.choice, Quot.sound]
+TransferDefs 7fa34a584fae3dae2d7226a880777aab26ec5c635a2462b3213cf002ae040cb9
+ShortTarget db94cd6b0c896cc1198b7ae90c72081c0118d84e277e7b0ed1b029337ed86e68
+TransferWeight cfefb08f19ff0293b8e1817bacf01a082799e8095dbea4b49623592c47eb4639
+'Erdos470.Elementary.Transfer.hasRule' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos470.Elementary.Transfer.Rule.full' depends on axioms: [propext, Classical.choice, Quot.sound]
+TransferMark 16be11918d270df1422ba96485a5a8952711a347593b4d1103a8b1415c410509
+TransferBounds 786b9dd6fdc937e71eaddf8be433afcd807b68554875f152816188cf0a5373bf
+'Erdos470.Elementary.Transfer.long_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+TransferPrime a4f746c3bc9d8d0f7863d20e0f0c86b34c7b15db9c8499e739f459d0bf771408
+'Erdos470.Elementary.Transfer.reduction' depends on axioms: [propext, Classical.choice, Quot.sound]
+TransferGrowth cd02b30887b5769414b309c7c60d7a8555851860a9d241604fb2f2bc8dcdd205
+TransferCost 95e033632c24b25a1b4da20c40460b2d70d6c194b70db1ce990ecf637f5bb986
+'Erdos470.Elementary.Transfer.transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+ShortDivisors 57d23a514631da0c28ee6d520c8b7a43126e4673456f1cc56def06891825fd70
+ShortNear 3bfe2459eb220af38352668dc7d0904c442b3d1c023513edb733f0325243d74e
+ProdDefs f169c7bfd25588e3c0b139941e54c943c2dbc8dd9248769f7c5ebfb10c94211f
+Resonance bbd2cdc71966bf4287462a2a611805239c7203944130c30a713c33f24c030931
+'PrimeReduction.Cyclic.geom_interval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PrimeReduction.Cyclic.separated_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PrimeReduction.Cyclic.near_integer_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PrimeReduction.Cyclic.dense_hits' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PrimeReduction.Cyclic.kernel_alternative' depends on axioms: [propext, Classical.choice, Quot.sound]
+HDeriv ce0c429f98d00098794183763f0673bd7d7b2215d8e64ef599a64327e20dbe64
+HSecond 9433b60c07afb495f488c2c6836bfc4ae5e2f07f7e8e6c3e9aa4b97140976d06
+ProdGram 314caa62823d599a18b78e40e33978decda2d249edca098d8f64661053114636
+HShift 4f0fbd47045f0190c05ed8c9e06bf814d57996f1301443c09697a3cbf035d387
+'Erdos470.Elementary.shift_average' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos470.Elementary.shift_phase' depends on axioms: [propext, Classical.choice, Quot.sound]
+ShortGap e6363962f76352b86cd5ab242245d972df0bce737cbe82496e42787add906489
+ShortQuad 65737b373201a59fe86199f977b1cfd72baf4e29218c27920e81b46e5bfe6017
+'Erdos470.Elementary.Transfer.Grid.chirp_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+ShortIntervals 98cf73c106d4fcbdccb41827cbc49f26ce3dfc07777a91fe6bb56a81d4bbd436
+ShortVariation 0af3246183af4a3a7b04637173220c224630fd446acdf1bfc8acf94293f52a42
+'Erdos470.Elementary.Transfer.diff_short' depends on axioms: [propext, Classical.choice, Quot.sound]
+ShortSums 4118a194549d75e3fce8aacb92a5ef947c8cc60e102f433e5bb3b4456a0a413b
+'Erdos470.Elementary.Transfer.oscillatory' depends on axioms: [propext, Classical.choice, Quot.sound]
+ShortNormTarget b576c904d836110fb68aed66f72ed871f03493a0209ebcb2da21b82708564b52
+ShortEnvelope 3b7a6e0b6468600cf900de1a767a103b7a3436cc818ee127b75d9caa8321ecca
+ShortBroad 280dedf477cd6a30aba263bd25981869d2b98a9a5ec7b90ac1ce3a83a127514c
+'Erdos470.Elementary.Transfer.comparison_inputs' depends on axioms: [propext, Classical.choice, Quot.sound]
+ShortAll 5b5ad34877636c0c7bbd3e29280c291c9518ec1b4ce060b5b9d8c5024226dae4
+'Erdos470.Elementary.Transfer.comparison_of_small' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos470.Elementary.Transfer.oscillation_of_small' depends on axioms: [propext, Classical.choice, Quot.sound]
+ProdBox 4258c04e97300cedb6a0821e78d236f417feadb0a61c48f1d9a3280ca4b94207
+ProdRanks 735c52616c321f9848cc2ad3aecdf4a19f4774de157efcf25cdffbb4b5083bd4
+ProdGrid 21946502948ebbcdd623621f23a229587ba50dbfb78b658beccbd671ccd86c2d
+ProdSquare 782f412da2b5c8db30dcb53c227794b951b941c50f77ced88e111eeabccbcafe
+ProdSegments 57960d075b71fadcd7ec7b8cdbeef5dc814292e2da4f4300dcb6fd696ff2acd7
+ProdExponents 8a0e5a34302e180a097418b35fa6830ba3d19f8878aa1f7f5ad7a6e7b113f4f9
+ProdSlow 5bbdcb0627e3c14d84beb18d583368e7dfb74d5cc3467b0f474b2b80db2ab008
+ProdWeak c229035320db8eded4f572ac478cdaa4e0606255bdd55f6f0a171d37ac015031
+ProdCombine 406919000c9a2b793adbbe2aec2a83dafb393b041323e901d90716fc9780d7fe
+ProdMean 1a60d897abaa7828409800d3c12e4647a644ddc424daeab353ee8d4a9a16f563
+ProdMesh 6b0a38a02736b9b9ab4ebec2961db7ea76675beeff42f67ec31829f92005ba68
+ProdMoment deed440d1eb5c22a842c88637f1948fe0bb5f640c728b8ce65d53bcada40bd24
+ProdTransforms 2c6668f416ac1fe8c62ce2285f9430b91f6bdac58dd76bd953d1042d733a0c0f
+ProdEndpoint ac688a350d739b03d0e8234d79103dcff4c94ae2652b193f083d321d885fbbdc
+ProdMeshGrowth 4ff818409fbd42fa63b6e71577f3139229ae721180df0e1cb3bd643ff72a9999
+ProdSmooth c21983b38b68180399caf0d4df015e58c7f0e4e0a544b5d20508482065c8b2af
+ProdSpectrum 158ddc3a5c6fc89e35e6a3d5e6e89aaf6a4064866fa1acc96b6e41ce664718e5
+ProdSharp e27690c97f23a39d6655457f696fbb2e71e29a0a6088e0711c9024cc8defb4d0
+ProdPartition 5182cb17197c474958cad5f4f3b25ebfb32b70344fc611eab68624b2b3da3d6e
+HSlope 45804f6d56ee17d065a8ac5ce32b6f117ca4e787a7b41b04fbd7aef91cd0f9d3
+HHigher f7e5cf2f113f828de27894b8d470e737e46c869d288e9ed08281595b4a0f2548
+'Erdos470.Elementary.higher_derivative' depends on axioms: [propext, Classical.choice, Quot.sound]
+HDyadic 5a8b4564573ad12e643e415415f8360d3a38a8e16d816bbdcc3e580103dacd7e
+HLog fbd6ebd04779320f62ba80725b2fcaed441baf9130a7dff2695c9c296794736d
+'Erdos470.Elementary.log_saved' depends on axioms: [propext, Classical.choice, Quot.sound]
+DftEnergy ef4ead9e76037b9e467c22ee4851b0e15746244d49d7688638e1adca899e25a3
+'PrimeReduction.Cyclic.inversion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PrimeReduction.Cyclic.parseval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PrimeReduction.Cyclic.corr_energy_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PrimeReduction.Cyclic.autocorr_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PrimeReduction.Cyclic.diff_energy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PrimeReduction.Cyclic.variation_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PrimeReduction.Cyclic.tail_energy' depends on axioms: [propext, Classical.choice, Quot.sound]
+HTwist 83eb2cbbcdda240b1cb4017b620ed8754c58b828f4ece87fa5f7d35b18bd069c
+'Erdos470.Elementary.LogSaved.twist' depends on axioms: [propext, Classical.choice, Quot.sound]
+ProdResidue 1d9c62d87a84b14e302c726640e9cd1718669e367d05de97a6656f1f1185dafa
+HKernel 77c30ec1ec8d018029fe472d5646ab402bf51fcdb957fc037366c8af458faaf8
+'Erdos470.Elementary.hasProdKernel' depends on axioms: [propext, Classical.choice, Quot.sound]
+ProdWindows 6edef9e41a9e8d42fd828a577b16d078b33ec5e24a36bc832d116207cfde3f09
+ProdLocal 6ec227e0a4e53fde9c2229d14ff32ec94e2999aab46a0ad4e7d1a05d026212a8
+ProdPhase 18b03489fa65c5901d4e71eaf8ab892bc859c688afc252860c9a8732c146476d
+ProdApprox 72158d9042a066ce08e07762d71dae99d6097ae969537e283b10e3ea3218c290
+ProdTransfer 3af6e3575eacfe5d690a1ca65f3cd60e42d2a64142b5f18222343e70cba26916
+ProdSmall ea50d0a785d0f8e8d7835c78a7d2434c05af46df114d63ddf23155b19db2884b
+HAbel e294d0154adcd8912b38a8117eeef41f83acba0307aeef3fe85281b772cf8fcd
+'Erdos470.Elementary.log_harmonic_saved' depends on axioms: [propext, Classical.choice, Quot.sound]
+HDivisor 1343324a768edc9dde4f675f0c4614ca6599fcb97411dfb66eb9dad0da279b3e
+'Erdos470.Elementary.sieve_high' depends on axioms: [propext, Classical.choice, Quot.sound]
+HPeriod dabff2d3851e3731161c61e31da2151f8a08996c243fbee99d53f22d67f36891
+'Erdos470.Elementary.sieveMean_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+HSignal d3b69d139fdc19b6a9d788113f4078f66ed5ff77607b065c3edace1b1a41c400
+'Erdos470.Elementary.signal_modulated' depends on axioms: [propext, Classical.choice, Quot.sound]
+HSieve 69499ed2eb6ef8b83baae7836f130e06faf379dfd98780197b5ffa8ce5310062
+'Erdos470.Elementary.sieve_kernel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos470.Elementary.sieve_cancel' depends on axioms: [propext, Classical.choice, Quot.sound]
+HUpper d5cc2106b2eb269cda90ce54f14d2a10e50ba589f5e12d3ea7b685b47b604998
+'Erdos470.Elementary.harmonic_kernel' depends on axioms: [propext, Classical.choice, Quot.sound]
+HRank ceadea89b2ba5e022a990c4d44d46da4b8e937e2a5409c20d4e473869a5ea9c7
+'Erdos470.Elementary.cube_moment' depends on axioms: [propext, Classical.choice, Quot.sound]
+HLarge a5ed77605a07b7cac57d1e57371561d99e49d64a71ad96ae5d093575d015d424
+'Erdos470.Elementary.hasProdLarge_of_cancellation' depends on axioms: [propext, Classical.choice, Quot.sound]
+ProdCancel 8cfbd8d91805ffaff5fa98facb289fe2c93f43e1a7d6169a4de0373b200afbab
+ProdPrimeNorm ac2853687023087b8c5b55f3bcc3cda972f50f1e7ef75afe13d6f2d2e4fab380
+ProdNeutral 5a2dad250c88c68b5488f0e9fe48b489f22cde386c7ea23e6eb2d2d0b7f5405b
+ProdNorm 956541771eb0e4fcca697208e80d18e0738440d09ff3c4b22dcf344c43135913
+RowModulation 97537a6f6d4ac1fe841c1a08e8da1d817adbca433adda04eed55f356295d310a
+'PrimeReduction.Cyclic.MatrixBound.phase_bits' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PrimeReduction.Cyclic.MatrixBound.rounded' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PrimeReduction.Cyclic.rounded_corr_energy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PrimeReduction.Cyclic.rounded_chirp_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PrimeReduction.Cyclic.rounded_strip' depends on axioms: [propext, Classical.choice, Quot.sound]
+SpectralBound f080a0271ea2daca4a5db22c3cbf101b483abf45e8ed3d8b6b130cde99d4870f
+'PrimeReduction.Cyclic.mass_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PrimeReduction.Cyclic.cover_energy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PrimeReduction.Cyclic.spectral_cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PrimeReduction.Cyclic.kernel_cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PrimeReduction.Cyclic.spectral_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+GridTail b1dd15ede307d718bee73a6992241b495be31ea672f4b42cd705361359976b15
+'PrimeReduction.Cyclic.chord_centered' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PrimeReduction.Cyclic.energy_outside_band' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PrimeReduction.Cyclic.diff_pair_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PrimeReduction.Cyclic.diff_chirp_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PrimeReduction.Cyclic.chirp_of_band' depends on axioms: [propext, Classical.choice, Quot.sound]
+Hyperbola a55dfa131cb851db3334a6b453b1b523ef83391969b0aa7c89d33f6db645e20e
+'PrimeReduction.Cyclic.hyperbola_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PrimeReduction.Cyclic.hyperbola_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+PaddedWindow e417c07b9d617e37108ae12c924ec7308dc532d762768e3e870dd1fc2490bc61
+'PrimeReduction.Lattice.Window.pad_diff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PrimeReduction.Lattice.Window.corr_pad' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PrimeReduction.Lattice.Window.hat_pad' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PrimeReduction.Lattice.Window.central_of_quadWave' depends on axioms: [propext, Classical.choice, Quot.sound]
+SlabGrid 056967fca67185478de0f17bc519936955d77a0ce154b2f0500e35951d5fdace
+'PrimeReduction.Lattice.Window.slab_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PrimeReduction.Lattice.Window.slab_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PrimeReduction.Lattice.sum_slabs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PrimeReduction.Lattice.Window.slab_reindex' depends on axioms: [propext, Classical.choice, Quot.sound]
+LeastSieve 44dcb04551687c2c1b5d635d7a87c67af16939531f8099c86c208bcaf3cd77ef
+'LeastSieve.prime_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeastSieve.small_remainder' depends on axioms: [propext, Classical.choice, Quot.sound]
+PrimeReduction 2e17f71c35014ac3463a2dc95400cddc2613437582f06bfe9602321a3a0f99c9
+'PrimeReduction.weighted_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PrimeReduction.prime_reciprocals_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PrimeReduction.exceptional_card_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PrimeReduction.weighted_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+TypeII 030ed1e7c903452bb07d4d9cb3d13fb458dbcdb75724c2c0dde88cad67272090
+'PrimeReduction.BinaryComparison.diagonal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PrimeReduction.BinaryComparison.ordered' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PrimeReduction.typeII_le_of_bilinear' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PrimeReduction.weighted_bound_of_bilinear' depends on axioms: [propext, Classical.choice, Quot.sound]
+FourthMoment e2d7b79d81096ecc05ee83d72ee4002bd0a6d9c35c7285e5ef31ae50bb6f07b4
+'PrimeReduction.rectangular_fourth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PrimeReduction.block_fourth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PrimeReduction.bilinear_of_blocks' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PrimeReduction.bilinear_of_moments' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PrimeReduction.bilinear_of_moments_log' depends on axioms: [propext, Classical.choice, Quot.sound]
+PositiveShifts 6c931de92144c410feef951562b930ecb6c518ef446ea4b446fa4b3ac6b953c5
+'PrimeReduction.fourth_le_diagonals' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PrimeReduction.increasing_eq_shifts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PrimeReduction.blockMoment_le_shifts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PrimeReduction.bilinear_of_shifts' depends on axioms: [propext, Classical.choice, Quot.sound]
+BlockCost b0bfe9ce3a8d9a5806a0b7e108ea513a3ad978a0205619fcb8d4bc75dd222b7a
+WindowBounds aa31d4d2c37c4317dc9d53caf89d1cc08768d3db2a00b91734faf870ce83117e
+'PrimeReduction.Lattice.Window.corner_move' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PrimeReduction.Lattice.Window.four_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PrimeReduction.Lattice.Window.corr_move' depends on axioms: [propext, Classical.choice, Quot.sound]
+SlabLoss 85830c18bf19c0b3f8e7437ce24a7a97de1bb410630bc4c1982bbe2517a58d94
+'PrimeReduction.Lattice.slab_mass_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PrimeReduction.Lattice.slab_mass_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PrimeReduction.Lattice.Window.mean_sub_slab' depends on axioms: [propext, Classical.choice, Quot.sound]
+CellGeometry b785c5466abe0a69e2b2d22f603e9b1eb6dfa02961ca32257ada89b217b91b81
+'PrimeReduction.Lattice.Window.freeze_move' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PrimeReduction.Lattice.Window.thaw_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PrimeReduction.Lattice.Window.partial_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+CellResidues d82cd48290f24f2344a4fed48c012a2b66496f546b6cd830fd46003dfd99f9a0
+'PrimeReduction.Lattice.Window.freeze_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PrimeReduction.Lattice.Window.periodic_row' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PrimeReduction.Lattice.periodic_mean' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PrimeReduction.Lattice.Window.periodic_diff' depends on axioms: [propext, Classical.choice, Quot.sound]
+FejerKernel 6bcabfef317b67223ff930dad323aafb0e49c4d57867e6a590361394be718579
+'PrimeReduction.Lattice.fejer_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PrimeReduction.Lattice.center_harmonic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PrimeReduction.Lattice.fejer_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+FejerAverage b96db3941a61447e177cde5f0a430121467b1af00ba8c4239dbb789ffa4637b7
+'PrimeReduction.Lattice.progression_mean' depends on axioms: [propext, Classical.choice, Quot.sound]
+GeometricAverage b40dde12454363b95f7ff29d3455ba523b06106868051fe91984ec671babd91f
+'PrimeReduction.Lattice.geom_perturbed' depends on axioms: [propext, Classical.choice, Quot.sound]
+CellSpacing a9eb387299801eb765d1cb3686b5b10bae95617fbd2fa1412ebc097b0e68ac13
+'PrimeReduction.Lattice.cell_geom_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PrimeReduction.Lattice.progressionLoss_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+LatticeCells 65ef2ca04c4c643853478173ee3c3bda5d250ebb561585c1da3ed4797b298dc6
+'PrimeReduction.Lattice.Window.cell_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PrimeReduction.Lattice.Window.shift_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PrimeReduction.Lattice.Window.bilinear' depends on axioms: [propext, Classical.choice, Quot.sound]
+BlockAlgebra 6a9f494f829afbb42a7687248acbaea009710cb0ac84cdb90a9162146ac9dd80
+'PrimeReduction.Lattice.CellScale.shift_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PrimeReduction.Lattice.CellScale.slab_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PrimeReduction.Lattice.CellScale.cell_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+GridAlgebra 4e5c59d70ca3c4cf34c9ef5ea78c4d66893d8c9f9cb1f5618c644d80631e6157
+'PrimeReduction.Lattice.CellScale.grid_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PrimeReduction.Lattice.CellScale.hyper_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PrimeReduction.Lattice.CellScale.total_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+BlockCutoffs d1a8c006a96290a9396182e8aa4c857e05de466670a582c098ae0b00da90fc18
+'PrimeReduction.Lattice.CutScale.admissible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PrimeReduction.Lattice.CutScale.ready' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PrimeReduction.Lattice.CutScale.cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+BilinearScale 7c454194ba52a291444fa82ded7299dd56624bc5e1277b93b1be6c1f9b875e49
+'PrimeReduction.Lattice.Window.bilinear_scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+WeightedTarget c4e2b33d42a28493584826e86ee1e19bc57d7b89c1a1e0a4e077886b5c93fcae
+'Erdos470.Elementary.WeightedEstimate.rough' depends on axioms: [propext, Classical.choice, Quot.sound]
+SmoothTarget 3fd98b3419607ecdd6387016b360347988b6c4573b8c2b5567327b31b74ca27c
+Residue 2f96b561f7ec95506c24ae445538d54bc6ca756deeca3538f70adc3a9f19bd50
+'PrimitiveWeird.no_representation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PrimitiveWeird.split_subset' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PrimitiveWeird.all_deficient' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PrimitiveWeird.primitive_weird' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PrimitiveWeird.unbounded_of_windows' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PrimitiveWeird.sample' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PrimitiveWeird.sample_shifted' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bridge 39a6c1dd32638cc60ee02487958fb5bd904d84decf82399458fd5bdd9bf900cc
+'Erdos470.infinite_of_localPrimes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos470.odd_of_localPrimes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos470.small_instance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos470.shifted_instance' depends on axioms: [propext, Classical.choice, Quot.sound]
+Variance bddf729f613ffa0079211cb0189f6058a2ad9846d03d08d19ac8b25461e0a6e4
+'Erdos470.Smoothing.variance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos470.Smoothing.variance_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos470.Smoothing.triangle_kernel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos470.Smoothing.local_of_estimates' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos470.Smoothing.infinite_of_estimates' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos470.Smoothing.odd_of_estimates' depends on axioms: [propext, Classical.choice, Quot.sound]
+VarianceTarget 3854d740c6a7bf5b2a720758195f624c0cd836dcf41ca6b537da90196b9b1db0
+TypeI 9e6bf12a522203bc570b96665e6769dbbdc366d89f3f7a4be5073f973c21b18d
+'Erdos470.Smoothing.LinearInput.typeI_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+KernelWave b4bf202d72a48b0adc8d099e5bb98056013c24eefb0039c2d8d6822d4f72e052
+'Erdos470.Smoothing.triangle_decay' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos470.Smoothing.test_pair_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos470.Smoothing.PrimeWaves.quadratic_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos470.Smoothing.PrimeWaves.typeI' depends on axioms: [propext, Classical.choice, Quot.sound]
+WaveLink 0e370565349e654c75c331c9085af5861eef16a67fec5dbfe713261f515fde34
+'Erdos470.Smoothing.test_diff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos470.Smoothing.test_window' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos470.Smoothing.PrimeWaves.window_quadratic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos470.Smoothing.PrimeWaves.central' depends on axioms: [propext, Classical.choice, Quot.sound]
+SmoothRange d6e6a2495b6e613b53690380522c1bb9cc2f1c7914a5fd6ce096fa44e012769a
+'Erdos470.Elementary.Transfer.smoothing_range' depends on axioms: [propext, Classical.choice, Quot.sound]
+SmoothMass d7f49e7956b2f0d919184111185f4cd4f8b6adb88cfc0ef6d0d5d7f98dadf51d
+'Erdos470.Elementary.Transfer.SmoothingRange.energy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos470.Elementary.Transfer.SmoothingRange.envelope' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos470.Elementary.Transfer.SmoothingRange.spread' depends on axioms: [propext, Classical.choice, Quot.sound]
+SmoothWaves e1c275b07622eaeb1de56ad3628d301daa300abef42a28bfe770dc0fe73c94e1
+'Erdos470.Elementary.Transfer.smooth_waves' depends on axioms: [propext, Classical.choice, Quot.sound]
+SmallSplit 73a21ff45860414030d1cafcb388a9b4cf6450c2aff82a946e6f715b10547ebc
+'Erdos470.Elementary.Transfer.Small.split_cross' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos470.Elementary.Transfer.Small.cross_reindex' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos470.Elementary.Transfer.Small.narrow_cross' depends on axioms: [propext, Classical.choice, Quot.sound]
+SmallGroup 4ffe9dc32a0326ac895ab0bf03033096265d52deb9672cbe143db629eb13b6e4
+'Erdos470.Elementary.Transfer.Small.large_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos470.Elementary.Transfer.Small.cross_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+SmallHarmonic 8459e943c6cf76d4afd9560e7ec6499596ef0087afaca0ced5c26a7344692189
+'Erdos470.Elementary.Transfer.Small.short_recip' depends on axioms: [propext, Classical.choice, Quot.sound]
+SmallBad 90910a11806d5afce978af8c0986ff9800f78362b5816515fc53414b9dfbc37c
+'Erdos470.Elementary.Transfer.Small.Bounds.narrow_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+SmallFinite e2509520deba18df4722fa6491c90dae254b46c9d481e94650ad89d6f0aecdc6
+'Erdos470.Elementary.Transfer.Small.Bounds.finite' depends on axioms: [propext, Classical.choice, Quot.sound]
+SmallGrowth de9a93111168f37c0664daff8dc39d4366153c28e203be24fcf52599b7b8a805
+'Erdos470.Elementary.Transfer.Small.ev_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos470.Elementary.Transfer.Small.ev_range' depends on axioms: [propext, Classical.choice, Quot.sound]
+ShiftDensity 683aa39cf1f03d7ad7e0b85e378d0f121a2b4423870c75bf093783d4db4b1621
+'Erdos470.Elementary.shift_main' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos470.Elementary.Majorant.shift_square' depends on axioms: [propext, Classical.choice, Quot.sound]
+ShiftCRT 5d2f8bec4d22d515b451749578fd358cdd717ac99fc1eebb69033422bba781ad
+'Erdos470.Elementary.pair_sum_expand' depends on axioms: [propext, Classical.choice, Quot.sound]
+WeightedFourth 80de9fac7151d228bc7ad05f3a9bbafbc574ec2898d25a398c2e396516de5877
+'Erdos470.Elementary.wBlock_fourth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos470.Elementary.wRectangular' depends on axioms: [propext, Classical.choice, Quot.sound]
+WeightedShifts 8a26f8ad15ebe1033234fa57379658950429f375a20ba7956b3fe129cf6a5cd0
+'Erdos470.Elementary.wMoment_le_shifts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos470.Elementary.subset_row_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos470.Elementary.wBox_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+KernelRows ba0bda471be93d419e6404cdc869af6d112475db808f064bd02e4dda7acdddfd
+'Erdos470.Elementary.gram_alternative' depends on axioms: [propext, Classical.choice, Quot.sound]
+WeightedKernel 45930f342cfff5ecf6ae47e0cd8dc9533c0ab0a35af589befd92009a2146acdc
+'Erdos470.Elementary.wKernel_alternative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos470.Elementary.norm_wKernel_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos470.Elementary.ShiftWeight.total' depends on axioms: [propext, Classical.choice, Quot.sound]
+WeightedSpectral 2678176a4bc60201477b37663db30063d7aafdb456d52a882d24a0fcd53d5e26
+'Erdos470.Elementary.wKernel_cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos470.Elementary.wSpectral_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+WeightedHyperbola 2f2dfc6f7e88bd047da29d5e6cad3a6db89a4387c52341903dd79dcbba68271c
+'Erdos470.Elementary.wHyperbola_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos470.Elementary.wHyperbola_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+WeightedSlab d02ce0f089bb894663e5cac3f58ae5079e1ed0d269dd52b02fcb27148693fe44
+'Erdos470.Elementary.RationalWaves.central' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos470.Elementary.wSlab_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos470.Elementary.wSlab_reindex' depends on axioms: [propext, Classical.choice, Quot.sound]
+WeightedSlabLoss fab0fca7696c050f6d665c8bcbe6e533788e2d5bdcb65383194212bd728ae2ad
+'Erdos470.Elementary.wMean_sub_slab' depends on axioms: [propext, Classical.choice, Quot.sound]
+ShiftAveraging 0b4fbc1c2d8c0c1cae90337fc0ae597bbf6d6dd3fe475e5307ea782def54e01f
+'Erdos470.Elementary.double_transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos470.Elementary.shift_to_mean' depends on axioms: [propext, Classical.choice, Quot.sound]
+ResidueRows 346174995bcc37696eff3d0a6a7977576e4fcb28c126a38a055bccd5badc135a
+'Erdos470.Elementary.restricted_freeze' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos470.Elementary.resPeriodic_row' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos470.Elementary.resPeriodic_mean' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos470.Elementary.resPeriodic_diff' depends on axioms: [propext, Classical.choice, Quot.sound]
+ResidueSpacing 104c601de48335cddb7903bc23d1608e47bd4e549dd89316e0080008fbf6ee52
+'Erdos470.Elementary.resProgressionLoss_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+ResidueCells d7f4f027e2dd71b10c00318c39849b6443f3baa832e5bbd392fcbf1ad8275ffa
+'Erdos470.Elementary.sum_offset' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos470.Elementary.res_full' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos470.Elementary.res_partial' depends on axioms: [propext, Classical.choice, Quot.sound]
+ResidueBlock 8166fa64f6a8d049457a9a67d89c400329e39bb29b4500dd0b866cd1f90a5a70
+'Erdos470.Elementary.row_approx' depends on axioms: [propext, Classical.choice, Quot.sound]
+WeightedRows 18e93f17e45ca1aee97fa0e1cb297fdcc26c690fff96258867782b62668e3d7b
+'Erdos470.Elementary.wide_reciprocal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos470.Elementary.wide_size' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos470.Elementary.discard_size' depends on axioms: [propext, Classical.choice, Quot.sound]
+WeightedDyadic 1a07a3b1cbac4a86c504709117190f746172110385e334c909e6b0c78f8e74e2
+'Erdos470.Elementary.weighted_of_blocks_log' depends on axioms: [propext, Classical.choice, Quot.sound]
+WeightedBlock 259090f229fef76436898c359a7039735bd4a0ec2bb63f9353c63401540c797c
+'Erdos470.Elementary.weighted_block' depends on axioms: [propext, Classical.choice, Quot.sound]
+WeightScales 3ac5505b56ab7f9f611e6a20eeb804b405af526543780e58b231c7734cf275e8
+'Erdos470.Elementary.make_weight_scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos470.Elementary.WeightScale.cells' depends on axioms: [propext, Classical.choice, Quot.sound]
+WeightFourier c46a6535b8736ad0ba069ab00086c07c50457edc34983b106ba9147daeec9905
+'Erdos470.Elementary.WeightScale.admissible' depends on axioms: [propext, Classical.choice, Quot.sound]
+WeightReady c55fcfecc78c1f457c107c09411672e67ae01dc49f2fe2084fe46251eb5d09e5
+'Erdos470.Elementary.WeightScale.ready' depends on axioms: [propext, Classical.choice, Quot.sound]
+WeightCharges eec9f413039a1e5762755538928ed3c65a96fbb29bbb6753f5683a03b99f0a49
+'Erdos470.Elementary.WeightScale.shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos470.Elementary.WeightScale.slab' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos470.Elementary.WeightScale.cells_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+WeightCosts 1db1226e1e0c5568117cbf79be6101a315701507bef37c8ae48abd81cbabb10a
+'Erdos470.Elementary.WeightScale.fourth_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos470.Elementary.WeightScale.hyper_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+WeightedEstimate a14b7ccb11bdce79425d084f5a3c75af13665a9bb74bbe10efe436eb162dec95
+'Erdos470.Elementary.weighted_estimate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos470.Elementary.rough_estimate' depends on axioms: [propext, Classical.choice, Quot.sound]
+SmallBilinear f43975ce3f81e501d8ddcb29db7036df1a0752fc19f3920f8d3925aad09c31ee
+'Erdos470.Elementary.Transfer.small_bilinear' depends on axioms: [propext, Classical.choice, Quot.sound]
+ProgressionBessel 177acbc7532471ce36ac3e948340069d31b6ddf21a3b06d2ffaa3ee85543a8ce
+'Erdos470.Elementary.wave_bessel' depends on axioms: [propext, Classical.choice, Quot.sound]
+ProgressionDivisors 124356adc36aba037e9bd964303eb949b7411e7238ce2e51efd17baea7055570
+'Erdos470.Elementary.divisor_square_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+ProgressionSpacing 97eaeab4a84fd258c129e0d91aa395ba449c13b00e8a776f7f301f32ce0732ed
+'Erdos470.Elementary.sample_energy' depends on axioms: [propext, Classical.choice, Quot.sound]
+ProgressionFinite b73b48d21c4e70c0968956e2fb88c94b2772d0274480de76e67e6bfdc7c688e1
+'Erdos470.Elementary.progression_finite' depends on axioms: [propext, Classical.choice, Quot.sound]
+ProgressionEstimate d98e44139a5aaf5e6d41c158ffdbc57eab55752a087af8032238ff895faba85c
+'Erdos470.Elementary.progression_estimate' depends on axioms: [propext, Classical.choice, Quot.sound]
+SmoothTest 6dd9b53f3697500d7d12ed22ee87ae9bb8ee9a645993ee860544f5ca5bbe5cb1
+'Erdos470.Elementary.Transfer.smooth_variance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos470.Elementary.Transfer.local_variance' depends on axioms: [propext, Classical.choice, Quot.sound]
+LocalScales 8ad357688addbd785f620d8b7d4c63733587dbd84359e8d3cc8ea969448d36d3
+'Erdos470.Elementary.Transfer.local_primes' depends on axioms: [propext, Classical.choice, Quot.sound]
+LocalPairs de61d690b15cdf4b6d4c9e77aa9b6b5b852e3531b11c5e65e6c01a67fa79b655
+'Erdos470.Elementary.Transfer.Abundance.Sizes.many_pairs' depends on axioms: [propext, Classical.choice, Quot.sound]
+LocalMulti 61853d00ca48b53722c30994a21e9457a355d47f3b5c96545f5519e9eba32207
+'Erdos470.Elementary.Transfer.Abundance.numerous' depends on axioms: [propext, Classical.choice, Quot.sound]
+LocalCounts 309583848353de178e7dbc7db2bdc3f640b4681ba6f6007a6d59faa74b771e1a
+'Erdos470.Elementary.Transfer.count_values' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos470.Elementary.Transfer.logarithmic_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+Erdos470.Elementary.Transfer.count_bases (h : LocalVariance) :
+  ∃ C,
+    0 < C ∧
+      ∃ M, ∀ (m : ℕ), M ≤ m → ∑ d ∈ m.divisors, d + 1 = 2 * m → ∃ S, ↑m ≤ C * log ↑m * ↑(#S) ∧ ∀ x ∈ S, Family m x.1 x.2
+Erdos470.Elementary.Transfer.count_three (h : LocalVariance) :
+  ∃ C, 0 < C ∧ ∀ᶠ (N : ℕ) in atTop, ↑N ^ (1 / 3) ≤ C * log ↑N * ↑(#(three N))
+'Erdos470.Elementary.Transfer.count_bases' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos470.Elementary.Transfer.count_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+SmoothLink 00413a372759a1b86170b6be742725df6c85c1a22fae9bf037db8414abaf408b
+Erdos470.Elementary.Transfer.infinite_of_periodic (h : PeriodicRoughCancellation) : Set.Infinite PrimitiveWeird
+'Erdos470.Elementary.Transfer.tests_of_periodic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos470.Elementary.Transfer.variance_of_periodic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos470.Elementary.Transfer.infinite_of_periodic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos470.Elementary.Transfer.three_of_periodic' depends on axioms: [propext, Classical.choice, Quot.sound]
+HMertens 48e9267904a53e781be11627b585b7b6a1fdde1edf92963c20be263448cfae73
+'Erdos470.Elementary.mertens_band' depends on axioms: [propext, Classical.choice, Quot.sound]
+HMangoldt 5c5fc24a215da05df70d1535bf5ce0add4ee7d432f0d98de3bbdfd35c7644394
+'Erdos470.Elementary.band_control' depends on axioms: [propext, Classical.choice, Quot.sound]
+ProdPeak 188659112c13a960eae333a606d6760ab871e5c4a3d2c5d9f1b1a7401123fab1
+ProdUpperPeak 28c489a4063403bfd19ce5aa207fa7b9adb40849cef2cf216e341859d6671429
+ProdStrict dea5ebd22d47d9b79a29057cf162f98effa4e8ae7a99f20a909dba6917c995ba
+HUniform 5bf3531bda16588b0d50187c0eeefc00bbad1ee01ab70acfee29b5f48f313aa3
+'Erdos470.Elementary.slope_strict' depends on axioms: [propext, Classical.choice, Quot.sound]
+HDouble ad1674aa8ee92f6d27e679d3212ed6fd220b38f4adf23a5b0c2d7379998c51f1
+'Erdos470.Elementary.Slope.double_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+HContract 6bc7438bf97b9ddcb23585d691f89b91779e061b5da90a52ab90599a211e2122
+'Erdos470.Elementary.wave_slope_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos470.Elementary.prime_from_selberg' depends on axioms: [propext, Classical.choice, Quot.sound]
+HConvolution 03f2e70cd8e520bdba91be728f2aa159661eb159bb942c4f538f5dd4851d3d0b
+'Erdos470.Elementary.rough_selberg_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos470.Elementary.rough_single_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+HLoss 2140b5ebaa6a7f3349de1b058777a1953a4154fee9932179c592434e3352c73c
+'Erdos470.Elementary.BandControl.selberg_loss' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos470.Elementary.sift_wave_cancel' depends on axioms: [propext, Classical.choice, Quot.sound]
+HRoughMass ce0f8fa982f09cb164ae4879075dfc34e17770f1e6fe9992439cdce09f349fff
+HRemainder 97537751bc7464146538c74c5b008ac1420a1c7ab3944f9d28eb05d9d070ce50
+'Erdos470.Elementary.selberg_cost_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+HSelberg 580d2eb85fa1451a97efb07c22357f100923c7d272ffa57150a7af1952b86f51
+'Erdos470.Elementary.hasSelberg' depends on axioms: [propext, Classical.choice, Quot.sound]
+HCancel eae777b9d8f34a31d583283c2c569589624cbc0b7b0eb2a786c7d27271851887
+'Erdos470.Elementary.prime_cancellation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos470.Elementary.rough_cancellation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos470.Elementary.hasProdLarge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos470.Elementary.Transfer.periodicRoughCancellation' depends on axioms: [propext, Classical.choice, Quot.sound]
+Elementary470 08689d14dd0a868c0e340a94f3b8c05497302b7388178b6baf0f43c040f3ac7c
+Erdos470.Elementary.erdos_470_ii : Set.Infinite PrimitiveWeird
+Erdos470.Elementary.three_prime_lower_bound :
+  ∃ C, 0 < C ∧ ∀ᶠ (N : ℕ) in atTop, ↑N ^ (1 / 3) ≤ C * log ↑N * ↑(#(three N))
+Erdos470.Elementary.many_per_base :
+  ∃ C,
+    0 < C ∧
+      ∀ᶠ (m : ℕ) in atTop,
+        ∑ d ∈ m.divisors, d + 1 = 2 * m →
+          ∃ T,
+            ↑m ≤ C * log ↑m * ↑(#T) ∧ ∀ n ∈ T, PrimitiveWeird n ∧ n ≤ 25 * m ^ 3 ∧ ∃ p q, Family m p q ∧ m * p * q = n
+Erdos470.Elementary.odd_of_odd_bases (hb : ∀ (M : ℕ), ∃ m, M ≤ m ∧ Odd m ∧ ∑ d ∈ m.divisors, d + 1 = 2 * m) :
+  ∃ n, n.Weird ∧ Odd n
+'Erdos470.Elementary.local_prime_theorem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos470.Elementary.erdos_470_ii' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos470.Elementary.three_prime_lower_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos470.Elementary.many_per_base' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos470.Elementary.odd_of_odd_bases' depends on axioms: [propext, Classical.choice, Quot.sound]
+StatementCheck.exact_target : {n | n.Weird ∧ ∀ d ∈ n.properDivisors, ¬d.Weird}.Infinite
+'StatementCheck.exact_target' depends on axioms: [propext, Classical.choice, Quot.sound]
+def Erdos470.PrimitiveWeird : ℕ → Prop :=
+fun n => n.Weird ∧ ∀ d ∈ n.properDivisors, ¬d.Weird
+def Nat.Weird : ℕ → Prop :=
+fun n => n.Abundant ∧ ¬n.Pseudoperfect
+def Nat.Pseudoperfect : ℕ → Prop :=
+fun n => 0 < n ∧ ∃ s ⊆ n.properDivisors, ∑ i ∈ s, i = n
+def Nat.Abundant : ℕ → Prop :=
+fun n => n < ∑ i ∈ n.properDivisors, i
+def Erdos470.Elementary.Transfer.three : ℕ → Finset ℕ :=
+fun N => {n ∈ Icc 1 N | Erdos470.PrimitiveWeird n ∧ #n.primeFactors = 3}
+def Erdos470.Elementary.Transfer.Family : ℕ → ℕ → ℕ → Prop :=
+fun m p q =>
+  Nat.Prime p ∧
+    Nat.Prime q ∧
+      2 < p ∧
+        p < q ∧
+          3 * m < p ∧ p < 4 * m ∧ 4 * m - 2 < q ∧ q < 5 * m ∧ (q - p) ^ 3 ≤ m ^ 2 ∧ Erdos470.PrimitiveWeird (m * p * q)
+ClusterVariance ab21149f35dac8deb22adcf130cfbcecd2091967ee81d2c9a3bd9e7acad66531
+'Erdos470.Elementary.Transfer.Cluster.band_variance' depends on axioms: [propext, Classical.choice, Quot.sound]
+ClusterPairs 4e7f67557d4daf35cb747e60dcc189ae13d7a64c3aec9ced3314f8e27df531a3
+'Erdos470.Elementary.Transfer.Cluster.many_shifted' depends on axioms: [propext, Classical.choice, Quot.sound]
+ClusterArithmetic 01010599e34316b4d39893946fd5a11a6582eb9d25316b4728bd18f8352f8354
+'Erdos470.Elementary.Transfer.Cluster.shifted_location' depends on axioms: [propext, Classical.choice, Quot.sound]
+ClusterCounts 365977e0af3463182be1f7f31cf620474de333e86d055758d8f37578b8379c8a
+Erdos470.Elementary.Transfer.Cluster.snapshots :
+  ∃ e₀,
+    0 < e₀ ∧ e₀ ≤ 1e-3 ∧ ∀ (e : ℝ), 0 < e → e ≤ e₀ → ∀ᶠ (m : ℕ) in atTop, ∑ d ∈ m.divisors, d + 1 = 2 * m → Snapshot m e
+'Erdos470.Elementary.Transfer.Cluster.snapshots' depends on axioms: [propext, Classical.choice, Quot.sound]
+ClusterPowers 655f0216115837eab4e5b6056a0de2486ad3be23f07a4b0e71a1f89c2e44c937
+Erdos470.Elementary.Transfer.Cluster.near_powers {ε : ℝ} (hε : 0 < ε) :
+  ∃ C,
+    0 < C ∧
+      ∀ᶠ (k : ℕ) in atTop,
+        have X := 2 ^ (3 * k + 4);
+        ∃ T,
+          ↑X ^ (1 / 3) ≤ C * log ↑X * ↑(#T) ∧
+            ∀ n ∈ T,
+              PrimitiveWeird n ∧
+                #n.primeFactors = 3 ∧
+                  n < X ∧
+                    ↑X ^ (7 / 9) ≤ ↑(X - n) ∧
+                      ↑(X - n) ≤ ↑X ^ (7 / 9 + ε) ∧ ↑X ^ (4 / 9) ≤ ↑(excessOf n) ∧ ↑(excessOf n) ≤ ↑X ^ (4 / 9 + ε)
+'Erdos470.Elementary.Transfer.Cluster.near_powers' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checked 186 modules and 275 axiom reports.
+Running leanchecker --fresh --verbose ClusterPowers
+replaying ClusterPowers with --fresh
+Kernel replay completed
+Verified all original and extension file hashes.
